@@ -2,7 +2,8 @@ It is easiest to send/receive Internet traffic.  It is not so easy to send/recei
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
 
-Because of the time it takes, I'll start with getting the hardware together.  The goal is to make the ["RasPi RF" add-on](https://github.com/jeelabs/embello/tree/master/projects/rpr).  This small board will plug into my new Raspberry Pi 3 Model B+. I will use [Jeelab's schematic](https://jeelabs.org/book/1521c/) as my starting point.
+Because of the time it takes, I'll start with getting the hardware together.  The goal is to make the ["RasPi RF" add-on](https://github.com/jeelabs/embello/tree/master/projects/rpr).  This small board will plug into my new Raspberry Pi 3 Model B+. I will use [Jeelab's schematic](https://jeelabs.org/book/1521c/) as my starting point.  [This diagram](https://jeelabs.org/book/1521a/) helped me best understand Jeelab's pinout mapping from the RFM69CW to the Raspberry Pi 1:  
+![Jeelab pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/JeeLab_raspberrypi_pinoutpng.png)
 
 Jeelab's schematic was based on [the Raspberry Pi 1 pinout](https://howto8165.wordpress.com/2014/08/15/raspberry-pi-pinout/):  
   
