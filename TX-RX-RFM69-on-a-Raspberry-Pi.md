@@ -9,4 +9,9 @@ Jeelab's schematic was based on [the Raspberry Pi 1 pinout](https://howto8165.wo
   
 ![Raspberry Pi 1 pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/RasberryPi_1_pinout.png)
 
-  I will not be adding an RFM70 to the PCB.  Simply mounting the RFM69 module onto the Raspberry Pi using Jeelab's pinout.  
+The Jeelab schematic uses the bottom 6 rows of the Raspberry Pi's header (pins 26 - pin 15).
+
+The Raspberry Pi 3 model B+ has equivalent pinouts:
+![Raspberry Pi 3 Jeelab pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/raspberrypi_3_pinout_for_jeelab.png)
+
+The GPIO pins are labeled differently.  I will be using Wiring Pi to talk to the RFM69's SPI from the Raspberry Pi.  I am pretty sure Wiring Pi hides the difference within a mapping layer.
