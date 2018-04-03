@@ -15,3 +15,6 @@ The Raspberry Pi 3 model B+ has equivalent pinouts ( [image from this web page](
 ![Raspberry Pi 3 Jeelab pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/raspberrypi_3_pinout_for_jeelab.png)
 
 The GPIO pins are labeled differently.  I will be using Wiring Pi to talk to the RFM69's SPI from the Raspberry Pi.  I am pretty sure Wiring Pi hides the difference within a mapping layer.
+
+# Installing SPI on the Raspberry Pi
+I found [this article](https://www.raspberrypi-spy.co.uk/2014/08/enabling-the-spi-interface-on-the-raspberry-pi/) very helpful.
