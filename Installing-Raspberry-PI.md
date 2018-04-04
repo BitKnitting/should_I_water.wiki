@@ -35,3 +35,12 @@ DESCRIPTION
        ment  is  given,  it  displays the status of all interfaces, even those
        that are down.  Otherwise, it configures an interface.
 ```
+## Turn On WiFi.
+I thought a good place to get info on how to get WiFi working would be [this article](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md).  Yet, when I tried  ```$ sudo iwlist wlan0 scan``` I would get ```wlan0     Interface doesn't support scanning : Network is down```.
+
+Running ```$ sudo -i```:
+```
+Wi-Fi is disabled because the country is not set.
+Use raspi-config to set the country before use.
+```
+NOTE: I believe I was getting this message every time I ssh'd in.  I just didn't read it!
