@@ -3,3 +3,6 @@ I install Raspberry Pi every once in a while.  Each time, I forget pieces of wha
 * Format the SD card using SDFormatter(Overwrite).
 * Download a Raspbian OS image.  I downloaded [Raspbian Stretch Light](https://www.raspberrypi.org/downloads/raspbian/).
 * Burn the Rasbian OS image onto the SD card using [Etcher](https://etcher.io/).
+* Open a Terminal window and check to see the SD card shows up:  ```$ ls \Volumes```.  You should see a boot volume.
+  * Try removing and reinserting the SD card if it doesn't show up.
+* Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
