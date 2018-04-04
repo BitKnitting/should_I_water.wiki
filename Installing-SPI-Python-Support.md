@@ -9,6 +9,25 @@ spi_bcm2835             7596  0
 $ ls /dev/spi*
 /dev/spidev0.0  /dev/spidev0.1
 ```
+## Loopback Test
+Run the [loopback test](https://www.raspberrypi.org/documentation/hardware/raspberrypi/spi/README.md) To verify SPI is working through MISO/MOSI.  First, I put a wire between the MOSI and MISO pins:
+![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)
+```
+$ wget https://raw.githubusercontent.com/raspberrypi/linux/rpi-3.10.y/Documentation/spi/spidev_test.c
+gcc -o spidev_test spidev_test.c
+./spidev_test -D /dev/spidev0.0
+spi mode: 0
+bits per word: 8
+max speed: 500000 Hz (500 KHz)
+
+FF FF FF FF FF FF
+40 00 00 00 00 95
+FF FF FF FF FF FF
+FF FF FF FF FF FF
+FF FF FF FF FF FF
+DE AD BE EF BA AD
+F0 0D
+
 ## Installing the Python SPI Wrapper
 I really like the latest version of Python, 3.6.  However, the RFM69 library must use 2.7.  The first thing to do is check what versions of Python are installed:
 ```
