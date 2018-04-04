@@ -8,3 +8,29 @@ I install Raspberry Pi every once in a while.  Each time, I forget pieces of wha
   * Try removing and reinserting the SD card if it doesn't show up.
 * I use ssh to communicate with the Raspberry Pi.  Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
   * You can verify the ssh file was created by: ```$ ls s*```.
+* Insert the SD Card into the Raspberry Pi.  
+* Plug the Raspberry Pi to power and Ethernet.
+* Optional: I like to use Angry IP to scan our network. Happily, I have always seen the ```raspberrypi.home``` server.
+* Open a window and start an ssh session, e.g.:```$ ssh pi@raspberrypi.com```
+* If I've reinstalled Raspbian, I'll get this message:
+```
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+```
+I just follow the directions in the message and try again.
+* I like to unplug the Raspberry Pi from Ethernet. This allows me to "play" with it closer to my desk.
+  * The first thing I do is use ifconfig to check how the networks are configured.  From ifconfig's man:
+```
+DESCRIPTION
+       Ifconfig  is  used to configure the kernel-resident network interfaces.
+       It is used at boot time to set up interfaces as necessary.  After that,
+       it  is  usually  only  needed  when  debugging or when system tuning is
+       needed.
+
+       If no arguments are given, ifconfig displays the  status  of  the  cur‐
+       rently  active interfaces.  If a single interface argument is given, it
+       displays the status of the given interface only; if a single  -a  argu‐
+       ment  is  given,  it  displays the status of all interfaces, even those
+       that are down.  Otherwise, it configures an interface.
+```
