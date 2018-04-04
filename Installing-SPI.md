@@ -1,0 +1,2 @@
+Now that the Raspberry Pi is up and running with wifi, it's time to install SPI.  The steps include:
+* Go into rasp configuration and enable SPI, i.e.: ```$ sudo raspi-config```...then get into interfacing options.  Choose SPI and choose Yes to turn on the interface.
