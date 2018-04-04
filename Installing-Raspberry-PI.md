@@ -46,3 +46,5 @@ Use raspi-config to set the country before use.
 NOTE: I believe I was getting this message every time I ssh'd in.  I just didn't read it!  
 ## Back To The Regularly Scheduled Process
 Once wlan0 was working, [the steps in the article](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) worked.
+
+YIPPEE! We've got WiFi on our Pi.
