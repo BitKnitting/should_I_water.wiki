@@ -19,8 +19,9 @@ I install Raspberry Pi every once in a while.  Each time, I forget pieces of wha
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 ```
 I just follow the directions in the message and try again.
-* I like to unplug the Raspberry Pi from Ethernet. This allows me to "play" with it closer to my desk.
-  * The first thing I do is use ifconfig to check how the networks are configured.  From ifconfig's man:
+# Installing WiFi
+I like to unplug the Raspberry Pi from Ethernet. This allows me to "play" with it closer to my desk.
+The first thing I do is use ifconfig to check how the networks are configured.  From ifconfig's man:
 ```
 DESCRIPTION
        Ifconfig  is  used to configure the kernel-resident network interfaces.
