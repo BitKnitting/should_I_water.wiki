@@ -1,0 +1,2 @@
+After moisture readings are taken, the Raspberry Pi server sends an email message to us.  To do this I need to prepare the Raspberry Pi:
+* Install a lightweight SMTP server and the libraries that handle emails: ``` $ sudo apt-get install ssmtp mailutils```
