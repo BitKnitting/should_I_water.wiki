@@ -26,5 +26,12 @@ To access SPI from Python, this library must be installed: ```$ sudo apt-get ins
 To install the Python SPI Wrapper, I first need to install the python dev tools so that python.h is available:
 ``` $ sudo apt-get install python-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
 [python-dev](https://docs.python.org/2/extending/extending.html) contains everything needed to compile python extension modules ().
-
-Now that the API gunk needed to get to Python.h has been installed, it's time to install the spidev Python extension: 
+### Install py-spidev
+Finally it is time to install [py-spidev](https://github.com/doceme/py-spidev).  I used the directions found in [this article.](https://www.raspberrypi-spy.co.uk/2014/08/enabling-the-spi-interface-on-the-raspberry-pi/):
+```
+wget https://github.com/Gadgetoid/py-spidev/archive/master.zip
+unzip master.zip
+rm master.zip
+cd py-spidev-master
+sudo python setup.py install
+```
