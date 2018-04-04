@@ -5,5 +5,5 @@ I install Raspberry Pi every once in a while.  Each time, I forget pieces of wha
 * Burn the Rasbian OS image onto the SD card using [Etcher](https://etcher.io/).
 * Open a Terminal window and check to see the SD card shows up:  ```$ ls \Volumes```.  You should see a boot volume.
   * Try removing and reinserting the SD card if it doesn't show up.
-* Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
+* I use ssh to communicate with the Raspberry Pi.  Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
   * You can verify the ssh file was created by: ```$ ls s*```.
