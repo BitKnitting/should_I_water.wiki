@@ -27,7 +27,7 @@ FF FF FF FF FF FF
 FF FF FF FF FF FF
 DE AD BE EF BA AD
 F0 0D
-
+```
 ## Installing the Python SPI Wrapper
 I really like the latest version of Python, 3.6.  However, the RFM69 library must use 2.7.  The first thing to do is check what versions of Python are installed:
 ```
