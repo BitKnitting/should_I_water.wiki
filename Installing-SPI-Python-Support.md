@@ -4,7 +4,10 @@ Now that the Raspberry Pi is up and running with wifi, it's time to install SPI.
 ```
 $ lsmod | grep spi
 spidev                  7373  0
-spi_bcm2835             7596  0
+spi_bcm2835             7596  0  
+  
+$ ls /dev/spi*
+/dev/spidev0.0  /dev/spidev0.1
 ```
 ## Installing the Python SPI Wrapper
 I really like the latest version of Python, 3.6.  However, the RFM69 library must use 2.7.  The first thing to do is check what versions of Python are installed:
