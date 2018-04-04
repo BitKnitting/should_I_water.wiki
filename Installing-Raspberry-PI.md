@@ -43,4 +43,6 @@ Running ```$ sudo -i```:
 Wi-Fi is disabled because the country is not set.
 Use raspi-config to set the country before use.
 ```
-NOTE: I believe I was getting this message every time I ssh'd in.  I just didn't read it!
+NOTE: I believe I was getting this message every time I ssh'd in.  I just didn't read it!  
+
+Once wlan0 was working, [the steps in the article](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) worked.
