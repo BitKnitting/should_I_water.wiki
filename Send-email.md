@@ -1,0 +1,20 @@
+One of the jobs of the Raspberry Pi server is to send an email message to us each morning.  The email contains info on what (if anything) needs watering.  We use two different email systems, gmail and outlook.
+# Sending email to gmail
+I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python) in a Python script on the Raspberry Pi to send a message to a gmail account.  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
+It is the last sentence that bothers me the most: "_You can continue to use this app by allowing access to less secure apps, but this may leave your account vulnerable._  
+  
+Ouch. That didn't sound good...onto Google's API...
+Only - I ran into problems blindly following [Google's Python Quickstart directions](https://developers.google.com/gmail/api/quickstart/python).
+## Credentials
+The first thing was [the scope of activities](https://developers.google.com/gmail/api/auth/scopes) the python script is authorized to do. I set this to:
+```
+OAUTH_SCOPE = 'https://www.googleapis.com/auth/gmail.send'
+```   
+Thanks to [Tanner's post](https://www.tannr.com/2015/01/19/python-and-the-gmail-api/)
+
+```
+# Try to retrieve credentials from storage or run the flow to generate them
+credentials = STORAGE.get()
+if credentials is None or credentials.invalid:
+    credentials = tools.run_flow(flow, STORAGE, flags, http=http)
+```
