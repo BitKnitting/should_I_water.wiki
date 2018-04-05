@@ -6,7 +6,9 @@ It is the last sentence that bothers me the most: "_You can continue to use this
 Ouch. That didn't sound good...onto Google's API...
 Only - I ran into problems blindly following [Google's Python Quickstart directions](https://developers.google.com/gmail/api/quickstart/python).
 ## Credentials
-The first thing was [the scope of activities](https://developers.google.com/gmail/api/auth/scopes) the python script is authorized to do. I set this to:
+The "big deal" in safely using gmail is to get the OAUTH credentials right.  This turned out to be not obvious to me.
+### Scope
+Make sure [the scope of activities](https://developers.google.com/gmail/api/auth/scopes) is set correctly. I set this to:
 ```
 OAUTH_SCOPE = 'https://www.googleapis.com/auth/gmail.send'
 ```   
