@@ -1,6 +1,7 @@
 One of the jobs of the Raspberry Pi server is to send an email message to us each morning.  The email contains info on what (if anything) needs watering.  We use two different email systems, gmail and outlook.
 # Gmail
-I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python) in a Python script on the Raspberry Pi to send a message to a gmail account.  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
+The test script is located [here](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py).
+I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
 It is the last sentence that bothers me the most: "_You can continue to use this app by allowing access to less secure apps, but this may leave your account vulnerable._  
   
 Ouch. That didn't sound good...onto Google's API...
@@ -20,10 +21,11 @@ import argparse
 parser = argparse.ArgumentParser(parents=[tools.argparser])
 flags = parser.parse_args()
 ```
-
+* See if the credential gunk is available and can be used.  If not, tools.run_flow with flags will let Google know we need an OAUTH token.  Google handles all this...
 ```
 # Try to retrieve credentials from storage or run the flow to generate them
 credentials = STORAGE.get()
 if credentials is None or credentials.invalid:
     credentials = tools.run_flow(flow, STORAGE, flags, http=http)
 ```
+OK.  That covers getting the credentials.  Now I can send the message!....The rest of the gunk in [the test script](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py) was found when googling for several examples.
