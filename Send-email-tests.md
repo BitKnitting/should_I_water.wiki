@@ -1,4 +1,4 @@
-One of the jobs of the Raspberry Pi server is to send an email message to us each morning.  The email contains info on what (if anything) needs watering.  We use two different email systems, gmail and outlook.
+One of the jobs of the Raspberry Pi server is to send an email message to us each morning.  The email contains info on what (if anything) needs watering.  We use two different email systems, gmail and outlook.  I haven't sent email from a Raspberry Pi.  The goal of this documentation is to provide enough detail so I can replicate sending gmail or outlook.com mail from a Raspberry Pi.
 # Gmail
 The test script is located [here](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py).
 I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
