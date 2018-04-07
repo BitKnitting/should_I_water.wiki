@@ -4,9 +4,12 @@ It is easiest to send/receive Internet traffic.  It is not so easy to send/recei
 My plan is to use [Eric Trombly's RFM69 Python library](https://github.com/etrombly/RFM69).
 
 ## Prerequisites
-* Python 2.x
-* RPI.GPIO
+* Python 2.x.  Python 2.x comes preinstalled.
+* RPI.GPIO.  I ran pip install rpi.gpio.  The version that was installed: ```RPi.GPIO (0.6.3)```
 * spidiv.  I have already installed spidiv when I was installing [Raspberry Pi support for SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI).
+## Is Eric's Library Working?
+### Hardware
+I made a 
 
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
