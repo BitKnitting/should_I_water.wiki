@@ -22,7 +22,8 @@ I mapped the pins based on [Eric's hardware setup](https://github.com/etrombly/R
 | MISO     |21     |
 | CLK      |23     |
 | CS       |24     |
-| GND      |25     |  
+| GND      |25     | 
+| RESET    |28     | 
   
 ![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)  
 Here is the pinout on the protoboard:  
