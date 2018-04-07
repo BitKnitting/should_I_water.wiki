@@ -24,7 +24,9 @@ I mapped the pins based on [Eric's hardware setup](https://github.com/etrombly/R
 | CS       |24     |
 | GND      |25     |  
   
-![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)
+![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)  
+Here is the pinout on the protoboard:  
+![Protoboard pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/pin_out_RFM69_protoboard.png)
 
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
