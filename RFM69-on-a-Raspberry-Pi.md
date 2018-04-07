@@ -1,5 +1,14 @@
 It is easiest to send/receive Internet traffic.  It is not so easy to send/receive RFM69 traffic.  I couldn't find a reasonable hat for the Pi, so I am exploring using an RFM69 915 MHz module [I bought on eBay.](https://www.ebay.com/itm/RFM69HW-RFM69CW-RFM69W-443Mhz-868Mhz-915Mhz-Wireless-Transceiver-Rfm12b-W/331976853568?hash=item4d4b5cc840:m:mA0YixY-WyExZBEEMyyt4yw)
 
+# RFM69 Python Library
+My plan is to use [Eric Trombly's RFM69 Python library](https://github.com/etrombly/RFM69).
+
+## Prerequisites
+* Python 2.x
+* RPI.GPIO
+* spidiv.  I have already installed spidiv when I was installing [Raspberry Pi support for SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI).
+
+
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
 
 Because of the time it takes, I'll start with getting the hardware together.  The goal is to make the ["RasPi RF" add-on](https://github.com/jeelabs/embello/tree/master/projects/rpr).  This small board will plug into my new Raspberry Pi 3 Model B+. I will use [Jeelab's schematic](https://jeelabs.org/book/1521c/) as my starting point.  [This diagram](https://jeelabs.org/book/1521a/) helped me best understand Jeelab's pinout mapping from the RFM69CW to the Raspberry Pi 1:  
