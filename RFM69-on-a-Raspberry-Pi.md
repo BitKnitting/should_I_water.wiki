@@ -7,11 +7,12 @@ My plan is to use [Eric Trombly's RFM69 Python library](https://github.com/etrom
 * Python 2.x.  Python 2.x comes preinstalled.
 * RPI.GPIO.  I ran pip install rpi.gpio.  The version that was installed: ```RPi.GPIO (0.6.3)```
 * spidiv.  I have already installed spidiv when I was installing [Raspberry Pi support for SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI).
-## Is Eric's Library Working?
+## Can I Get Eric's Library Working?
 ### Hardware
-I made a prototype board using [Adafruit's RFM69 (915MHz) BoB](https://www.adafruit.com/product/3070):
-![Adafriot's RFM69 BoB](https://cdn-learn.adafruit.com/assets/assets/000/031/722/small360/adafruit_products_pinouts.jpg)
-  I mapped the pins based on [Eric's hardware setup](https://github.com/etrombly/RFM69) and the Raspberry Pi 3 model b pinout:
+I made a prototype board using [Adafruit's RFM69 (915MHz) BoB](https://www.adafruit.com/product/3070):  
+![Adafriot's RFM69 BoB](https://cdn-learn.adafruit.com/assets/assets/000/031/722/small360/adafruit_products_pinouts.jpg)  
+I used all pins on the bottom row except the EN pin.  
+I mapped the pins based on [Eric's hardware setup](https://github.com/etrombly/RFM69) and the Raspberry Pi 3 model b pinout:
 
 | RFM69 pin| Pi pin|
 | :------- |:------| 
