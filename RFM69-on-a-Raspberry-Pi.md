@@ -11,6 +11,12 @@ My plan is to use [Eric Trombly's RFM69 Python library](https://github.com/etrom
 ### Hardware
 I made a 
 
+| RFM69 pin| Pi pin|
+| :------- |:------| 
+| 3v3      |17     |
+| DIO0     |18     |
+![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)
+
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
 
