@@ -27,7 +27,17 @@ I mapped the pins based on [Eric's hardware setup](https://github.com/etrombly/R
   
 ![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)  
 Here is the pinout on the protoboard:  
-![Protoboard pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/pin_out_RFM69_protoboard.png)
+![Protoboard pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/pin_out_RFM69_protoboard.png)  
+  
+Finally, here is the prototype board I made:
+![RFM69 prototypeboard](https://github.com/BitKnitting/should_I_water/blob/master/images/RFM89_Protoboard.jpg)
+### Software
+[Erik's RFM69 library](https://github.com/etrombly/RFM69) has two python libraries:
+* [RFM89.py](https://github.com/etrombly/RFM69/blob/master/RFM69.py)
+* [RFM69registers.py](https://github.com/etrombly/RFM69/blob/master/RFM69registers.py)  
+I copied the libraries into the /usr/lib/python2.7 directory on the Raspberry Pi.
+### Test 1: 
+
 
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
