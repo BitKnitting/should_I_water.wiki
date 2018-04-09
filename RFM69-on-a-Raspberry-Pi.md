@@ -39,7 +39,7 @@ Finally, here is the prototype board I made:
 * [RFM69registers.py](https://github.com/etrombly/RFM69/blob/master/RFM69registers.py)  
 I copied the libraries into the /usr/lib/python2.7 directory on the Raspberry Pi.
 ### Test 1: 
-
+* Using pin 28 gave the error: ```ValueError: 'The channel sent is invalid on a Raspberry Pi'```.  Switched to pin 22.
 
 
 My plan is to follow [the RFM69 on Raspberry Pi outlined by Jeelabs](https://jeelabs.org/2015/05/20/rfm69-on-raspberry-pi/).
