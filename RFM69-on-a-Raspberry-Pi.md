@@ -9,6 +9,8 @@ My plan is to use [Eric Trombly's RFM69 Python library](https://github.com/etrom
 * spidiv.  I have already installed spidiv when I was installing [Raspberry Pi support for SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI).
 ## Can I Get Eric's Library Working?
 ### Hardware
+Here's the RFM69CHW pin out from [the datasheet](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf):
+![RFM69CHW pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/RFM69CHW_pinout.png)  
 I made a prototype board using [Adafruit's RFM69 (915MHz) BoB](https://www.adafruit.com/product/3070):  
 ![Adafriot's RFM69 BoB](https://cdn-learn.adafruit.com/assets/assets/000/031/722/small360/adafruit_products_pinouts.jpg)  
 I used all pins on the bottom row except the EN pin.  
