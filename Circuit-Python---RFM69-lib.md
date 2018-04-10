@@ -1,0 +1,3 @@
+As I write this, [the latest version of CircuitPython is 2.2.4](https://github.com/adafruit/circuitpython/releases/tag/2.2.4).  
+* copy [adafruit-circuitpython-feather_m0_rfm69-2.2.4.bin](https://github.com/adafruit/circuitpython/releases/download/2.2.4/adafruit-circuitpython-feather_m0_rfm69-2.2.4.bin) to my local drive.
+* Use [BOSSA](https://github.com/shumatech/BOSSA) to install onto the Feather (choosing the option to erase all files).
