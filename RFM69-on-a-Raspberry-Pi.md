@@ -38,7 +38,8 @@ Finally, here is the prototype board I made:
 * [RFM89.py](https://github.com/etrombly/RFM69/blob/master/RFM69.py)
 * [RFM69registers.py](https://github.com/etrombly/RFM69/blob/master/RFM69registers.py)  
 I copied the libraries into the /usr/lib/python2.7 directory on the Raspberry Pi.
-### Test 1: 
+# Test
+The test sends RFM69 packets between the Raspberry Pi and an RFM69CHW Feather.
 * Using pin 28 gave the error: ```ValueError: 'The channel sent is invalid on a Raspberry Pi'```.  Switched to pin 22.
 
 
