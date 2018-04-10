@@ -5,7 +5,8 @@ A row in the database:
 Record type = 0
 
 
-Record type = 1
+Record type = 1  
+
 | data/time    | record type    | planter      | sensor 1     | s 2      |  s 3 | s 4 | s 5 |
 | :---         |     :---:      |          ---:| --------     | -------- | ---- | --- | --- |
 | git status   | git status     | git status    | value 1    | va;ie    | 
