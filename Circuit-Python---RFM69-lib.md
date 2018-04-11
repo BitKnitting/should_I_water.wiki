@@ -12,5 +12,8 @@ rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}
 mkdir .fseventsd
 touch .fseventsd/no_log .metadata_never_index .Trashes
 ```
+# Install the RFM69 library files
+* Make a lib directory on the CircuitPython, e.g.: ```mkdir /Volumes/CIRCUITPY/lib```
+* Copy the files into the CircuitPython's lib directory, e.g....assuming the contents of [adafruit_bus_device](https://github.com/adafruit/Adafruit_CircuitPython_BusDevice/releases) and adafruit_rfm69.mpy are located within the directory the terminal window was open to: ```cp -r . /Volumes/CIRCUITPY/lib/```
 # Test
 The test is between the Raspberry Pi and the Feather.  The Raspbery Pi's code is located....
