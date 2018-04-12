@@ -44,10 +44,10 @@ lrwxrwxrwx 1 root root      10 Jan 20  2017 /usr/bin/python3m -> python3.5m
 ```
 Which tells me I have both version 2.x and 3.x installed.  All is good for now.
 ## Install python-spidev
-To access SPI from Python, this library must be installed: ```$ sudo apt-get install python-spidev```
+To access SPI from Python, this library must be installed: ```$ sudo apt-get install python-spidev python3-spidev```
 ## Install wrapper
 To install the Python SPI Wrapper, I first need to install the python dev tools so that python.h is available:
-``` $ sudo apt-get install python-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
+``` $ sudo apt-get install python-dev python3-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
 [python-dev](https://docs.python.org/2/extending/extending.html) contains everything needed to compile python extension modules ().
 ### Install py-spidev
 Finally it is time to install [py-spidev](https://github.com/doceme/py-spidev).  I used the directions found in [this article.](https://www.raspberrypi-spy.co.uk/2014/08/enabling-the-spi-interface-on-the-raspberry-pi/):
