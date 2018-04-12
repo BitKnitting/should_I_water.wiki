@@ -31,7 +31,7 @@ DE AD BE EF BA AD
 F0 0D
 ```
 # Slap on the Python Layer
-I really like the latest version of Python, 3.6.  However, the RFM69 library must use 2.7.  The first thing to do is check what versions of Python are installed:
+I like to check what versions of Python are installed:
 ```
  $ ls -la /usr/bin/python*
 lrwxrwxrwx 1 root root       9 Jan 24  2017 /usr/bin/python -> python2.7
@@ -45,6 +45,7 @@ lrwxrwxrwx 1 root root      10 Jan 20  2017 /usr/bin/python3m -> python3.5m
 Which tells me I have both version 2.x and 3.x installed.  All is good for now.
 ## Install python-spidev
 To access SPI from Python, this library must be installed: ```$ sudo apt-get install python-spidev python3-spidev```
+# NOTE: DON'T THINK I NEED!
 ## Install wrapper
 To install the Python SPI Wrapper, I first need to install the python dev tools so that python.h is available:
 ``` $ sudo apt-get install python-dev python3-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
@@ -58,3 +59,4 @@ rm master.zip
 cd py-spidev-master
 sudo python setup.py install
 ```
+# END OF DON'T THINK I NEED.
