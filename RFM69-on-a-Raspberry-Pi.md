@@ -43,7 +43,8 @@ The library has two __init()__ functions.  Both use an asterisk as a parameter t
 * ```def __init__(self, address, *, offset=0, bits=1):```
 * ```def __init__(self, spi, cs, reset, frequency, *, sync_word=b'\x2D\xD4',preamble_length=4, encryption_key=None, high_power=True, baudrate=10000000):```    
   
-I had not seen an asterisk used as a parameter passed into a function.  According to [this Stackoverflow article](https://stackoverflow.com/questions/14301967/python-bare-asterisk-in-function-argument), this is a feature of Python 3...`* is used to force the caller to use named arguments`  
+I had not seen an asterisk used as a parameter passed into a function.  According to [this Stackoverflow article](https://stackoverflow.com/questions/14301967/python-bare-asterisk-in-function-argument), this is a feature of Python 3...`* is used to force the caller to use named arguments`.  
+What RTFM you say?  Apparently, this feature is covered in the [Python 3 documentation](https://docs.python.org/3/reference/compound_stmts.html#function-definitions).  Ugh.  I'm not smart enough to read this correctly...or it is not written for a person who comes from my context.  Thank you, Stackoverflow!
   
   
 [Erik's RFM69 library](https://github.com/etrombly/RFM69) has two python libraries:
