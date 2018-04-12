@@ -60,3 +60,20 @@ cd py-spidev-master
 sudo python setup.py install
 ```
 # END OF DON'T THINK I NEED.
+# Speaking SPI
+* Import the module:   
+```import spidev```
+* initialize the interface:
+```
+        self._device = spidev.SpiDev()
+        self._device.open(0, 0)
+        self._device.max_speed_hz = baudrate
+        self._device.mode = 0b00
+```
+baudrate is the value passed into the RFM69 class.  Mode:
+```
+Description: Property that gets / sets the SPI mode as two bit pattern of Clock Polarity and
+Phase [CPOL|CPHA]
+Range: 0b00 = 0 .. 0b11 = 3
+```
+The commands for sending/receiving data do not seem well documented to me.
