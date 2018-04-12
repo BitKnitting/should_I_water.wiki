@@ -6,7 +6,15 @@ I install Raspberry Pi every once in a while.  Each time, I forget pieces of wha
 * Burn the Rasbian OS image onto the SD card using [Etcher](https://etcher.io/).
 * Open a Terminal window and check to see the SD card shows up:  ```$ ls \Volumes```.  You should see a boot volume.
   * Try removing and reinserting the SD card if it doesn't show up.
-* I use ssh to communicate with the Raspberry Pi.  Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
+* I have been using ssh to talk with the Raspberry Pi.  I just recently received [a console cable](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview) from Adafruit.  So far the only challenge I have had is typing in ```$ screen /dev/cu.SLAB_USBtoUART 115200``` and getting back the screen was busy.  To fix this: 
+```
+lsof | grep SLAB*
+screen    18900 margaret    5u      CHR               20,5   0t19827     1385 /dev/cu.SLAB_USBtoUART
+screen -x 18900
+```
+the session number (18900 in this case) will be different.
+
+* I also use ssh to communicate with the Raspberry Pi.  Get ssh to work by going to the boot drive: ```$ cd \Volumes\boot``` and creating an ssh file: ```$ touch ssh```.
   * You can verify the ssh file was created by: ```$ ls s*```.
 * Insert the SD Card into the Raspberry Pi.  
 * Plug the Raspberry Pi to power and Ethernet.
