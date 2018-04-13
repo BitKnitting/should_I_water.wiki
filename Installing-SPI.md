@@ -1,7 +1,7 @@
-The steps to get SPI up and running on a Raspberry Pi 3 model b include:
+Initially, SPI is not enabled on a Raspberry Pi.  
 # Enable SPI
 i.e.: ```$ sudo raspi-config```...then get into interfacing options.  Choose SPI and choose Yes to turn on the interface.
-## Check
+# Check
 Check to see that the SPI drivers are running on the Raspberry Pi:
 ```
 $ lsmod | grep spi
@@ -11,7 +11,7 @@ spi_bcm2835             7596  0
 $ ls /dev/spi*
 /dev/spidev0.0  /dev/spidev0.1
 ```
-## Loopback Test
+# Loopback Test
 Run the [loopback test](https://www.raspberrypi.org/documentation/hardware/raspberrypi/spi/README.md) To verify SPI is working through MISO/MOSI.  First, I put a wire between the MOSI and MISO pins:
 ![SPI pins on Raspberry Pi 3](http://robotics.hobbizine.com/pics/rdupi.png)
 ```
@@ -47,19 +47,10 @@ Which tells me I have both version 2.x and 3.x installed.  All is good for now.
 To access SPI from Python, this library must be installed: ```$ sudo apt-get install python-spidev python3-spidev```
 # NOTE: DON'T THINK I NEED!
 ## Install wrapper
-To install the Python SPI Wrapper, I first need to install the python dev tools so that python.h is available:
+To install the Python Extensions Wrapper, I first need to install the python dev tools so that python.h is available:
 ``` $ sudo apt-get install python-dev python3-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
 [python-dev](https://docs.python.org/2/extending/extending.html) contains everything needed to compile python extension modules ().
-### Install py-spidev
-Finally it is time to install [py-spidev](https://github.com/doceme/py-spidev).  I used the directions found in [this article.](https://www.raspberrypi-spy.co.uk/2014/08/enabling-the-spi-interface-on-the-raspberry-pi/):
-```
-wget https://github.com/Gadgetoid/py-spidev/archive/master.zip
-unzip master.zip
-rm master.zip
-cd py-spidev-master
-sudo python setup.py install
-```
-# END OF DON'T THINK I NEED.
+
 # Speaking SPI
 * Import the module:   
 ```import spidev```
@@ -77,3 +68,19 @@ Phase [CPOL|CPHA]
 Range: 0b00 = 0 .. 0b11 = 3
 ```
 The commands for sending/receiving data do not seem well documented to me.
+
+## Polarity and Phase
+Because I continually learn then forget what Polarity and Phase mean, I take a swig at explaining...   
+(NOTE: We found [Elliot Williams' Hackaday article on SPI](https://hackaday.com/2016/07/01/what-could-go-wrong-spi/) to be useful).
+The SPI diagram from the [atm90e26 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf) section 4.1.1:
+![SPI MODE ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_SPI_FIGURE_3.png)
+SCLK idles HIGH. This means the ATM90E26 has POLARITY = 1.   
+  
+As [noted by Elliot](https://hackaday.com/2016/07/01/what-could-go-wrong-spi/), phase describes whether the data is going to be read on the first clock transition (phase = 0) or the second (phase = 1).   
+  
+Phase=1 is used by ATM90E26 SPI transmission.  
+  
+POLARITY = 1, PHASE = 1 -> ATM90E26 SPI transmission used SPI mode 3.
+![Elliot's SPI table from Hackaday article](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_CPOL_CPHA_FROM_HACKADAY_ARTICLE.png)
+  
+
