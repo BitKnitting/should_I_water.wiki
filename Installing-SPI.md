@@ -1,3 +1,5 @@
+Sometimes we just need a person who is great at explaining technical stuff.  TonyD did an excellent video: [_Raspberry Pi & Python SPI Deep Dive with TonyD!_](https://www.youtube.com/watch?v=bHpnu1te0uU).
+
 Initially, SPI is not enabled on a Raspberry Pi.  
 # Enable SPI
 i.e.: ```$ sudo raspi-config```...then get into interfacing options.  Choose SPI and choose Yes to turn on the interface.
