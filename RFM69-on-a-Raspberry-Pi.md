@@ -1,3 +1,11 @@
+The Raspberry Pi talks to an RFM69 chip over SPI.  I couldn't find a reasonable Raspberry Pi Hat (is that what extension boards are called?) or Python library.  So I'm going to take off my floaties and jump into the deep end of the pool.  My goal is to get Adafruit's RFM69 Circuit Python library ported enough to be able to send and receive to a Feather.  At least for testing purposes, I will be using [Adafruit's RFM69CHW breakout board](https://www.adafruit.com/product/3070).
+
+# SPI Issues
+SPI issues I have come across while porting the Adafruit Circuit Python RFM69 library]:
+* In order to see packets on my logic analyzer, the baud rate needs to be set lower than the default of 10MHz.  T The Logic analyzer is able to capture at a max of ~ 5MHz.  So I'm thinking <= 2.5MHz.
+* The guidance in the [_RFM69 tricks for young players video_](https://youtu.be/7ItrQ6Ow_4c?t=170) advised the baud rate must be at least 62.5KHz.
+
+
 It is easiest to send/receive Internet traffic.  It is not so easy to send/receive RFM69 traffic.  I couldn't find a reasonable hat for the Pi, so I am exploring using an RFM69 915 MHz module [I bought on eBay.](https://www.ebay.com/itm/RFM69HW-RFM69CW-RFM69W-443Mhz-868Mhz-915Mhz-Wireless-Transceiver-Rfm12b-W/331976853568?hash=item4d4b5cc840:m:mA0YixY-WyExZBEEMyyt4yw)
 
 # RFM69 Python Library
