@@ -13,4 +13,7 @@ The Adafruit RFM69 BoB pin <-> Raspberry Pi 3 model b header pins mapping I used
 | GND      |25     | 
 | RESET    |22     |   
   
-For reference, the Raspberry Pi 3 model b header:![Raspberry Pi 3 model b header](https://github.com/BitKnitting/should_I_water/blob/master/images/Proto_RFM69_pi_BoB.png)
+For reference, the Raspberry Pi 3 model b header:![Raspberry Pi 3 model b header](https://github.com/BitKnitting/should_I_water/blob/master/images/Proto_RFM69_pi_BoB.png)  
+  
+Here's the RFM69CHW pin out from [the datasheet](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf):
+![RFM69CHW pinout](https://github.com/BitKnitting/should_I_water/blob/master/images/RFM69CHW_pinout.png) 
