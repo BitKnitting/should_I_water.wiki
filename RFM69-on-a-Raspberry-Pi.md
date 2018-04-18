@@ -1,8 +1,19 @@
-The Raspberry Pi talks to an RFM69 chip over SPI.  I couldn't find a reasonable Raspberry Pi Hat (is that what extension boards are called?) or Python library.  So I'm going to take off my floaties and jump into the deep end of the pool.  My goal is to get Adafruit's RFM69 Circuit Python library ported enough to be able to send and receive to a Feather.  At least for testing purposes, I will be using [Adafruit's RFM69CHW breakout board](https://www.adafruit.com/product/3070).  The reasons I chose the option to port Adafruit's RFM69 Circuit Python library:
-* It's pure Python.
-* The Feather uses it.  I plan to use the Feather at node locations.
-* It is based on the [RadioHead library](https://github.com/hallard/RadioHead).  Any RFM69 library has a bunch of preamble and RFM69 setup gook.  All the RFM69 register info and protocol gobbly gook is identified and defined.  Whew!  The RFM69 datasheet is difficult to grasp, particularly given I don't have a background in wireless protocols.
-* I continue to learn from Tony D.  I trust his work and I feel very happy working on Adafruit projects.  Folks there treat us customers like friends and family.
+# What I want to do
+I want to:
+* Communicate between the Feather and the Raspberry Pi over RFM69.
+* Write all code in Python.  
+  
+My goal is NOT to:
+* Write a generic solution.  Rather the code works for the should_I_water experience.
+# Challenges
+The challenges I ran across included:
+* could not find a great [pHAT](https://www.raspberrypi.org/blog/introducing-raspberry-pi-hats/).  Unlike Arduino shields, there are not a gazillion different pHATs for the Raspberry Pi.  I could not find one with the RFM69 chip.
+*  Finding an RFM69 Python module that speaks the protocol of [the RadioHead library](https://github.com/hallard/RadioHead).  Adafruit's RFM69 CircuitPython module is based on the RadioHead library.  This has implications during initialization and handshakes when sending/receiving data over the RFM69 protocol.
+# Solutions
+* Built a prototype RFM69 pHAT using [Adafruit's RFM69CHW breakout board](https://www.adafruit.com/product/3070).
+* Ported Adafruit's RFM69 CircuitPython module to the Raspberry Pi.  Note: I have only tested the features I needed for this project.
+
+
 
 # SPI Issues
 SPI issues I have come across while porting the Adafruit Circuit Python RFM69 library]:
