@@ -11,4 +11,6 @@ The Adafruit RFM69 BoB pin <-> Raspberry Pi 3 model b header pins mapping I used
 | CLK      |23     |
 | CS       |24     |
 | GND      |25     | 
-| RESET    |22     | 
+| RESET    |22     |   
+  
+For reference, the Raspberry Pi 3 model b header:![Raspberry Pi 3 model b header](https://github.com/BitKnitting/should_I_water/blob/master/images/Proto_RFM69_pi_BoB.png)
