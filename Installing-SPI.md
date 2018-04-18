@@ -52,7 +52,7 @@ To install the Python Extensions Wrapper, I first need to install the python dev
 ``` $ sudo apt-get install python-dev python3-dev```.  As noted in [this Stack Overflow exchange](https://stackoverflow.com/questions/31002091/what-is-python-dev-package-used-for): 
 [python-dev](https://docs.python.org/2/extending/extending.html) contains everything needed to compile python extension modules ().
 
-# Speaking SPI
+# Setup SPI
 * Import the module:   
 ```import spidev```
 * initialize the interface:
