@@ -1,1 +1,14 @@
 The prototype RFM69 pHAT connects [Adafruit's RFM69CHW breakout board](https://www.adafruit.com/product/3070) to a Raspberry Pi 3 model b.
+# Pin Mapping
+The Adafruit RFM69 BoB pin <-> Raspberry Pi 3 model b header pins mapping I used:
+
+| RFM69 BoB pin| Pi pin|
+| :-------: |:------| 
+| 3v3      |17     |
+| DIO0     |18     |
+| MOSI     |19     |
+| MISO     |21     |
+| CLK      |23     |
+| CS       |24     |
+| GND      |25     | 
+| RESET    |22     | 
