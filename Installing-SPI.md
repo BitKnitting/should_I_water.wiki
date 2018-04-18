@@ -1,4 +1,4 @@
-Sometimes we just need a person who is great at explaining technical stuff.  TonyD did an excellent video: [_Raspberry Pi & Python SPI Deep Dive with TonyD!_](https://www.youtube.com/watch?v=bHpnu1te0uU).
+I was not familiar with SPI on the Raspberry Pi.  I found TonyD's video: [_Raspberry Pi & Python SPI Deep Dive with TonyD!_](https://www.youtube.com/watch?v=bHpnu1te0uU) to be a good starting point.
 
 Initially, SPI is not enabled on a Raspberry Pi.  
 # Enable SPI
@@ -83,5 +83,9 @@ Phase=1 is used by ATM90E26 SPI transmission.
   
 POLARITY = 1, PHASE = 1 -> ATM90E26 SPI transmission used SPI mode 3.
 ![Elliot's SPI table from Hackaday article](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_CPOL_CPHA_FROM_HACKADAY_ARTICLE.png)
+# SPI Issues
+SPI issues I have come across while porting the Adafruit Circuit Python RFM69 library:
+* In order to see packets on my logic analyzer, the baud rate needs to be set lower than the default of 10MHz.  The Logic analyzer is able to capture at a max of ~ 5MHz.  So I'm thinking <= 2.5MHz.
+* The guidance in the [_RFM69 tricks for young players video_](https://youtu.be/7ItrQ6Ow_4c?t=170) advised the baud rate must be at least 62.5KHz.
   
 
