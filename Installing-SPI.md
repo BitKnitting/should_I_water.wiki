@@ -1,3 +1,6 @@
+# Go To The Source
+The code I'm talking about is located in [this GitHub repository](https://github.com/BitKnitting/RFM69_pi/blob/master/RFM69_pi.py)
+# Intro
 I was not familiar with SPI on the Raspberry Pi.  I found TonyD's video: [_Raspberry Pi & Python SPI Deep Dive with TonyD!_](https://www.youtube.com/watch?v=bHpnu1te0uU) to be a good starting point.
 
 Initially, SPI is not enabled on a Raspberry Pi.  
@@ -68,7 +71,9 @@ Description: Property that gets / sets the SPI mode as two bit pattern of Clock 
 Phase [CPOL|CPHA]
 Range: 0b00 = 0 .. 0b11 = 3
 ```
-The commands for sending/receiving data do not seem well documented to me.
+# Send/Receive
+After reviewing [tightdev's SpiDev doc](http://tightdev.net/SpiDev_Doc.pdf),I use XFER to send/receive over SPI.  
+See the _read and _write functions.
 
 ## Polarity and Phase
 Because I continually learn then forget what Polarity and Phase mean, I take a swig at explaining...   
