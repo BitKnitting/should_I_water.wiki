@@ -4,6 +4,7 @@
 * [Sending email - test scripts](https://github.com/BitKnitting/should_I_water/wiki/Send-email-tests)
 
 Sensors
+* [Feather node](https://github.com/BitKnitting/should_I_water/wiki/Feather-Node)
 
 Raspberry Pi
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
