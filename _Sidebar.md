@@ -11,7 +11,7 @@ Raspberry Pi
 * [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi)
   * [pHAT Prototype](https://github.com/BitKnitting/should_I_water/wiki/Prototype-RFM69-pHAT)
   * [SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI)
-* [Get moisture readings](https://github.com/BitKnitting/should_I_water/wiki/Get-Readings)  
+* [Receive and Store Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
   
 RFM69CHW Feather
 * [CircuitPython]
