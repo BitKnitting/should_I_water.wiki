@@ -5,6 +5,17 @@ I used systemd to manage the services running on the Raspberry Pi.  Being new to
 # Useful Commands
 I found the following commands the most useful as I was working with systemd.  I executed them from within a ssh connection to my Raspberry Pi:
 * ```systemctl list-units | grep .service``` - lists all the current services running.  I like to get a bigger picture on what's running on my Raspberry Pi.
+* ```systemctl status happyday-collect.service```- checks the status of a service.
+* ```journalctl _PID=561``` - where the process ID will vary based on the system status.  This command is useful when I did ```systemctl status...``` and got back a failed state, e.g.:
+```
+ $ systemctl status happyday-collect.service
+happyday-collect.service - Collect moisture readings.
+   Loaded: loaded (/lib/systemd/system/happyday-collect.service; enabled; systemvendor preset: enabled)
+   Active: failed (Result: exit-code) since Wed 2018-04-25 10:52:43 PDT; 49s ago
+  Process: 561 ExecStart=/usr/bin/python3 /home/pi/RFM69_Pi/rcv_store_measurements.py (code=exited, status=1/FAILURE)
+ Main PID: 561 (code=exited, status=1/FAILURE)
+```
+
 * ```journalctl -u happyday-collect.service --since today``` - check for errors or other messages related to systemd's running of a service.  (Note: see [this post on systemd journaling](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
 
 
