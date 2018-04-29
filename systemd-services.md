@@ -15,6 +15,7 @@ happyday-collect.service - Collect moisture readings.
   Process: 561 ExecStart=/usr/bin/python3 /home/pi/RFM69_Pi/rcv_store_measurements.py (code=exited, status=1/FAILURE)
  Main PID: 561 (code=exited, status=1/FAILURE)
 ```
+The status feedback told me systemd couldn't start the service.  The process ID is 561...
 
 * ```journalctl -u happyday-collect.service --since today``` - check for errors or other messages related to systemd's running of a service.  (Note: see [this post on systemd journaling](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
 
