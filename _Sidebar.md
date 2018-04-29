@@ -12,7 +12,7 @@ Raspberry Pi
   * [pHAT Prototype](https://github.com/BitKnitting/should_I_water/wiki/Prototype-RFM69-pHAT)
   * [SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI)
 * Scripts
-  * [Receive and Store Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
+  * [Collect Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
   * [Send Mail](https://github.com/BitKnitting/should_I_water/wiki/Send-email)
 * [systemd services](https://github.com/BitKnitting/should_I_water/wiki/systemd-services)
    * collecting readings
