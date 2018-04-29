@@ -1,8 +1,10 @@
 At around 5AM each morning, I send an email to myself and my husband.  The email contains text similar to:  
-  
-planters out front - Unless the weather says otherwise, you should water.
+ 
+***
+ 
+planters out front - Unless the weather says otherwise, you should water.  
 The weather: Mostly cloudy throughout the day.
-
+***
 
 
 One of the jobs of the Raspberry Pi server is to send an email message to us each morning.  The email contains info on what (if anything) needs watering.  We use two different email systems, gmail and outlook.  I haven't sent email from a Raspberry Pi.  The goal of this documentation is to provide enough detail so I can replicate sending gmail or outlook.com mail from a Raspberry Pi.
