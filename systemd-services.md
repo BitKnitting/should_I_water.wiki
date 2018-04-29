@@ -18,6 +18,8 @@ happyday-collect.service - Collect moisture readings.
 The status feedback tells me this service is enabled (i.e.: it will start when the system boots).  However, the service couldn't be started.  The process ID is 561...
 
 * ```journalctl -u happyday-collect.service --since today``` - check for errors or other messages related to systemd's running of a service.  (Note: see [this post on systemd journaling](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
+* ```sudo systemctl disable happyday-collect.service``` - use disable or enable to change whether the service starts when the system boots.  ```sudo``` is used when changing / manipulating services.
+* ```sudo systemctl stop happyday-collect.service``` - use stop or start to stop/start the service.
 
 
 # Autorun
