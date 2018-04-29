@@ -5,6 +5,7 @@ I used systemd to manage the services running on the Raspberry Pi.  Being new to
 # Useful Commands
 I found the following commands the most useful as I was working with systemd.  I executed them from within a ssh connection to my Raspberry Pi:
 * ```systemctl list-units | grep .service``` - lists all the current services running.  I like to get a bigger picture on what's running on my Raspberry Pi.
+* ```journalctl -u happyday-collect.service --since today``` - check for errors or other messages related to systemd's running of a service.  (Note: see [this post on systemd journaling](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
 
 
 # Autorun
