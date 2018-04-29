@@ -14,7 +14,7 @@ Raspberry Pi
 * Scripts
   * [Receive and Store Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
   * Send Mail
-* Running Scripts as Systemd services
+* [systemd services](https://github.com/BitKnitting/should_I_water/wiki/systemd-services)
    * collecting readings
    * sending mail
   
