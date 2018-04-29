@@ -1,7 +1,6 @@
 At around 5AM each morning, I send an email to myself and my husband.  The email contains text similar to:  
  
 ***
- 
 planters out front - Unless the weather says otherwise, you should water.  
 The weather: Mostly cloudy throughout the day.
 ***
