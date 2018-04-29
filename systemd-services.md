@@ -1,6 +1,7 @@
 I used systemd to manage the services running on the Raspberry Pi.  Being new to systemd, I found the following info useful to figure out how to get systemd to do what I want:
 * [Intro to systemd video](https://youtu.be/AtEqbYTLHfs?t=147).  
   * [Place in the video where using commands starts](https://youtu.be/AtEqbYTLHfs?t=230).
+* [systemd in Raspberry Pi documentation](https://www.raspberrypi.org/documentation/linux/usage/systemd.md)
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
 # Useful Commands
 I found the following commands the most useful as I was working with systemd.  I executed them from within a ssh connection to my Raspberry Pi:
