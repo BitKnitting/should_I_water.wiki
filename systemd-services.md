@@ -3,11 +3,13 @@ I used systemd to manage the services running on the Raspberry Pi.  Being new to
   * [Place in the video where using commands starts](https://youtu.be/AtEqbYTLHfs?t=230).
 * [systemd in Raspberry Pi documentation](https://www.raspberrypi.org/documentation/linux/usage/systemd.md)
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
-# Location of systemd service files
-systemd service files are located at ```/lib/systemd/system```.  Once I created my .service file, I copied it there and tried out some of the commands. e.g.: ```sudo happyday-collect.service /lib/systemd/system/.```
+# Make sure to do...
+* copy service file to where systemd expects it to be.  systemd service files are located at ```/lib/systemd/system```.  Once I created my .service file, I copied it there and tried out some of the commands. e.g.: ```sudo happyday-collect.service /lib/systemd/system/.```
+* To make sure systemd can execute the script, be sure to ```sudo chmod +x {python script}```
+
 # Useful Commands
 I found the following commands the most useful as I was working with systemd.  I executed them from within a ssh connection to my Raspberry Pi:
-* To make sure systemd can execute the script, be sure to ```sudo chmod +x {python script}```
+
 * ```systemctl list-units | grep .service``` - lists all the current services running.  I like to get a bigger picture on what's running on my Raspberry Pi.
 * ```systemctl status happyday-collect.service```- checks the status of a service.
 * ```journalctl _PID=561``` - where the process ID will vary based on the system status.  This command is useful when my service failed to start (i.e.: checked this with ```systemctl status ...```) and got back a failed state, e.g.:
