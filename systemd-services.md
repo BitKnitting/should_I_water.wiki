@@ -29,6 +29,6 @@ The status feedback tells me this service is enabled (i.e.: it will start when t
 * ```sudo systemctl daemon-reload``` - run after making a change to the .service file.
 * ```sudo systemctl restart happyday-collect.service``` - run after sending systemctl the daemon-reload command.
 # Environment Variables
-I rely on Outlook and gmail to send mail for me.  This means I need an account for both.  I don't want to make these readily available on GitHub, so I use an environment file.
+I rely on Outlook and gmail to send mail for me.  This means I need an account for both.  I don't want the usernames and passwords I use to be readily available on GitHub.  Rather, I rely on systemd's EnvironmentFile directive.  I followed the example in [this stackexchange](https://unix.stackexchange.com/questions/287743/making-environment-variables-available-for-downstream-processes-started-within-a).  I created an env_variables directory on the Raspberry Pi.  Within that directory, I placed a file containing usernames and passwords.  The contents from this directory are not copied to GitHub.
 
 
