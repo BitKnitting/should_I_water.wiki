@@ -1,14 +1,23 @@
 At around 5AM each morning, I send an email to myself and my husband.  The email contains text similar to:  
  
 ***
+Good Morning!  
+  
 planters out front - Unless the weather says otherwise, you should water.  
   
-The weather: Mostly cloudy throughout the day.
+The weather: Mostly cloudy throughout the day.  
+
+The battery level is at 3.1V  
+  
+You're welcome!  
+With love, Ladybug Frank
 ***
 I use gmail.  My husband uses Outlook.  Sadly, sending mail is not as simple as I thought it would be.
 # Gmail
+I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the scary message I would get when I didn't:
+
 The test script is located [here](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py).
-I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
+  I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
 It is the last sentence that bothers me the most: "_You can continue to use this app by allowing access to less secure apps, but this may leave your account vulnerable._  
   
 Ouch. That didn't sound good...onto Google's API...
