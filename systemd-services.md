@@ -4,7 +4,7 @@ I used systemd to manage the services running on the Raspberry Pi.  Being new to
 * [systemd in Raspberry Pi documentation](https://www.raspberrypi.org/documentation/linux/usage/systemd.md)
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
 # Location of systemd service files
-systemd service files are located at ```/lib/systemd/system```.  Once I created my .service file, I copied it there and tried out some of the commands.
+systemd service files are located at ```/lib/systemd/system```.  Once I created my .service file, I copied it there and tried out some of the commands. e.g.: ```sudo happyday-collect.service /lib/systemd/system/.```
 # Useful Commands
 I found the following commands the most useful as I was working with systemd.  I executed them from within a ssh connection to my Raspberry Pi:
 * To make sure systemd can execute the script, be sure to ```sudo chmod +x {python script}```
@@ -24,6 +24,8 @@ The status feedback tells me this service is enabled (i.e.: it will start when t
 * ```journalctl -u happyday-collect.service --since today``` - check for errors or other messages related to systemd's running of a service.  (Note: see [this post on systemd journaling](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
 * ```sudo systemctl disable happyday-collect.service``` - use disable or enable to change whether the service starts when the system boots.  ```sudo``` is used when changing / manipulating services.
 * ```sudo systemctl stop happyday-collect.service``` - use stop or start to stop/start the service.
+* ```sudo systemctl daemon-reload``` - run after making a change to the .service file.
+* ```sudo systemctl restart happyday-collect.service``` - run after sending systemctl the daemon-reload command.
 # Environment Variables
 I rely on Outlook and gmail to send mail for me.  This means I need an account for both.  I don't want to make these readily available on GitHub, so I use an environment file.
 
