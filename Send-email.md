@@ -16,12 +16,12 @@ I use gmail.  My husband uses Outlook.  Sadly, sending mail is not as simple as 
 # Gmail
 I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the scary message I would get when I didn't:  
 ![gmail blocked sign-in](https://it.brown.edu/sites/it/files/Gtemp_BlockedSignInAttempt_0.jpg)  
-Ouch. That didn't sound good...onto Google's API...
+It is the last sentence that bothers me the most: "_You can continue to use this app by allowing access to less secure apps, but this may leave your account vulnerable._  ...Ouch. That didn't sound good...onto Google's API...
 Only - I ran into problems blindly following [Google's Python Quickstart directions](https://developers.google.com/gmail/api/quickstart/python).
 
 The test script is located [here](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py).
   I did this because of the OAUTH requirements.  When I used what looked like [a common way](http://iqjar.com/jar/sending-emails-from-the-raspberry-pi/) to send mail from a Raspberry Pi, I would get a scary gmail message:![Blocked gmail](https://github.com/BitKnitting/should_I_water/blob/master/images/gmail_blocked.png)
-It is the last sentence that bothers me the most: "_You can continue to use this app by allowing access to less secure apps, but this may leave your account vulnerable._  
+
   
 
 ## Credentials
