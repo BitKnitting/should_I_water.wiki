@@ -38,6 +38,11 @@ The status feedback tells me this service is enabled (i.e.: it will start when t
 * ```sudo systemctl stop happyday-collect.service``` - use stop or start to stop/start the service.
 * ```sudo systemctl daemon-reload``` - run after making a change to the .service file.
 * ```sudo systemctl restart happyday-collect.service``` - run after sending systemctl the daemon-reload command.
+*```$ systemctl list-timers
+NEXT                         LEFT     LAST                         PASSED       UNIT                         ACTIVATES
+Wed 2018-05-02 00:35:40 PDT  11h left Tue 2018-05-01 09:17:51 PDT  3h 42min ago apt-daily.timer              apt-daily.service
+Wed 2018-05-02 05:00:00 PDT  15h left n/a                          n/a          happyday-email.timer         happyday-email.service
+```
 # Environment Variables
 I rely on Outlook and gmail to send mail for me.  This means I need an account for both.  I don't want the usernames and passwords I use to be readily available on GitHub.  Rather, I rely on systemd's EnvironmentFile directive.  I followed the example in [this stackexchange](https://unix.stackexchange.com/questions/287743/making-environment-variables-available-for-downstream-processes-started-within-a).  I created an env_variables directory on the Raspberry Pi.  Within that directory, I placed a file containing usernames and passwords.  The contents from this directory are not copied to GitHub.
 # Run Service at Specific Time
