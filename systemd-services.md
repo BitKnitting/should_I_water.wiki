@@ -37,7 +37,7 @@ The status feedback tells me this service is enabled (i.e.: it will start when t
 * ```sudo systemctl disable happyday-collect.service``` - use disable or enable to change whether the service starts when the system boots.  ```sudo``` is used when changing / manipulating services.
 * ```sudo systemctl stop happyday-collect.service``` - use stop or start to stop/start the service.
 * ```sudo systemctl daemon-reload``` - run after making a change to the .service file.
-* ```sudo systemctl restart happyday-collect.service``` - run after sending systemctl the daemon-reload command.
+* ```sudo systemctl restart happyday-collect.service``` - run after sending systemctl the daemon-reload command.  
 ```$ systemctl list-timers
 NEXT                         LEFT     LAST                         PASSED       UNIT                         ACTIVATES
 Wed 2018-05-02 00:35:40 PDT  11h left Tue 2018-05-01 09:17:51 PDT  3h 42min ago apt-daily.timer              apt-daily.service
