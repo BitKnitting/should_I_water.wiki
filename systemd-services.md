@@ -46,6 +46,8 @@ _Timers are systemd unit files with a suffix of .timer. Timers are like other un
   
 _For each .timer file, a matching .service file exists (e.g. foo.timer and foo.service). **The .timer file activates and controls the .service file. The .service does not require an [Install] section as it is the timer units that are enabled**._
 
+I enabled/activated (started) the happyday-email.timer unit.  That tells systemd to start up the happyday-email.service.
+
 
 
 I decided the best way to do this is to add a systemd timer file as described in [this post](https://www.certdepot.net/rhel7-use-systemd-timers/).  
