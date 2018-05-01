@@ -1,4 +1,4 @@
-The systemd services used for this project include:
+The systemd services include:
 * [happyday-collect.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-collect.service) - Listen for RFM69 moisture packets coming in from a Moisture Puck.  When a reading comes in, store it in the database.
 * [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service) and [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer) - Send an email at 5AM every day with the "should i water" info in the database.  The moisture pucks should be sending readings in at 4AM.  
   
