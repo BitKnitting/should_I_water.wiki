@@ -1,12 +1,12 @@
-I used systemd to manage the services running on the Raspberry Pi.  Being new to systemd, I found the following info useful to figure out how to get systemd to do what I want:
+The systemd services used for this project include:
+* [happyday-collect.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-collect.service) - Listen for RFM69 moisture packets coming in from a Moisture Puck.  When a reading comes in, store it in the database.
+* [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service) and [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer) - Send an email at 5AM every day with the "should i water" info in the database.  The moisture pucks should be sending readings in at 4AM.  
+  
+ Being new to systemd, I found the following info useful to figure out how to get systemd to do what I want:
 * [Intro to systemd video](https://youtu.be/AtEqbYTLHfs?t=147).  
   * [Place in the video where using commands starts](https://youtu.be/AtEqbYTLHfs?t=230).
 * [systemd in Raspberry Pi documentation](https://www.raspberrypi.org/documentation/linux/usage/systemd.md)
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
-# Services
-The systemd services used for this project include:
-* [happyday-collect.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-collect.service) - Listen for RFM69 moisture packets coming in from a Moisture Puck.  When a reading comes in, store it in the database.
-* [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service) and [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer) - Send an email at 5AM every day with the "should i water" info in the database.  The moisture pucks should be sending readings in at 4AM.
 # Make sure to...
 * set permissions so systemd can execute the script: ```sudo chmod +x {python script}```
 * copy service file to where systemd expects it to be.  systemd service files are located at ```/lib/systemd/system```.  Once I created my .service file, I copied it there and tried out some of the commands. e.g.: ```sudo happyday-collect.service /lib/systemd/system/.```
