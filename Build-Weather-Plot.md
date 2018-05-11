@@ -1,4 +1,4 @@
-
+The Python script is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/plot_weather_lib.py).
 # Create a plot based on the chance of rain
 Use matplotlib to make the plot.  Use the darknet weather APIs to
 get the chance of rain.
