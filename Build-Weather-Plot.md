@@ -2,6 +2,8 @@
 # Create a plot based on the chance of rain
 Use matplotlib to make the plot.  Use the darknet weather APIs to
 get the chance of rain.
+
+The Python script I used is avaialable at this GitHub location.
 ***
 NOTE: Initially, I used Jupyter to try this stuff out.
 
@@ -40,7 +42,7 @@ import urllib3
 
 ```
 
-## Get the today's weather forecast.
+## Get today's weather forecast.
 
 
 ```python
@@ -66,6 +68,7 @@ def get_weather_forecast():
         else:
             prediction_data = weather_prediction['hourly']['data']
             first_hour = prediction_data[0]['time']
+            # Just predict for _NUMBER_OF_HOURS
             last_hour = datetime.fromtimestamp(first_hour) + timedelta(hours=_NUMBER_OF_HOURS)
             prediction_list = []
             for hour_data in prediction_data:
@@ -156,7 +159,7 @@ plot_weather(prediction_list)
 ```
 
 
-![png](output_6_0.png)
+![weather plots](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/output_6_0.png)
 
 
 ## Jumping Point
@@ -185,7 +188,7 @@ plt.show()
 ```
 
 
-![png](output_8_0.png)
+![jumping off point](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/output_8_0.png)
 
 
 
