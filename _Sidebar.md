@@ -14,6 +14,7 @@ Raspberry Pi
 * Scripts
   * [Using environment variables](https://github.com/BitKnitting/should_I_water/wiki/Environment-Variables)
   * [Collect Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
+  * [Build Weather Plots](https://github.com/BitKnitting/should_I_water/wiki/Build-Weather-Plot)
   * [Send Mail](https://github.com/BitKnitting/should_I_water/wiki/Send-email)
 * [systemd services](https://github.com/BitKnitting/should_I_water/wiki/systemd-services)
 
