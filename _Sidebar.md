@@ -3,8 +3,7 @@
 [The Server's Jobs](https://github.com/BitKnitting/should_I_water/wiki/The-Server's-Jobs)
 * [Sending email - test scripts](https://github.com/BitKnitting/should_I_water/wiki/Send-email-tests)
 
-Moisture Puck
-* [Feather node](https://github.com/BitKnitting/should_I_water/wiki/Feather-Node)
+[Moisture Puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck)
 
 Raspberry Pi
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
