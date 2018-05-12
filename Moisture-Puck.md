@@ -1,1 +1,31 @@
-Our front yard has three planters.  Each planter has an RFM69CHW Feather reading five moisture sensors and sending the readings to the Raspberry Pi.  I wanted to use Circuit Python.  Unfortunately, I ended up using Arduino code because I want to conserve battery use.  After all, readings will only be taken at 4AM every day.  Most of the time that lazy Feather will sleep...sleep...sleep....
+Here is an image of a Moisture Puck:  
+(TBD: Picture of moisture puck).
+# Hardware
+The hardware includes a Feather RFM69HCW and an inexpensive moisture sensor.
+# Firmware
+The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  
+  
+* I wanted to use CircuitPython.  Not having the ability to wake up the M0 stopped me....sadly...i.e. I could not do this:
+```
+/********************************************************
+  set_rtc
+  see https://www.arduino.cc/en/Reference/RTC
+********************************************************/
+void set_rtc() {
+  rtc.setTime(timeInfo.values.hour, timeInfo.values.minute, timeInfo.values.second);
+  rtc.setAlarmTime(timeInfo.values.wateringHour, 00, 00);
+  rtc.enableAlarm(rtc.MATCH_HHMMSS);
+}
+/********************************************************
+  go_to_sleep
+********************************************************/
+void go_to_sleep() {
+  rf69.sleep();
+  rtc.standbyMode();
+}
+/********************************************************
+  wake_up - called back by rtc when an alarm goes off.
+********************************************************/
+void wake_up() {
+}
+```
