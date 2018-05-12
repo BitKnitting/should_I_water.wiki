@@ -1,3 +1,6 @@
+
+<center><img src="https://docs.google.com/drawings/d/e/2PACX-1vSLICmh9uR_3SFu_krcrWCe5AHRhU0Esla6MUpfaxHlxnEj4SthmrvgNiRCP1X3N6Xq6XVXjHv5bC_6/pub?w=697&amp;h=485"></center>
+  
 Here is an image of a Moisture Puck:  
 (TBD: Picture of moisture puck).
 # Hardware
