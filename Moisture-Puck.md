@@ -7,8 +7,11 @@ Here is an image of a Moisture Puck:
 The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an enclosure.  I tried making a robust enclosure on my 3D printer.  However, I was not able to make an enclosure that sufficiently withstood the sun and rain.  
 # Firmware
 The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vS6zYysDk-sYO7mGuKIsptws-d8RmVcmiP8wN6_pZ2PlUClvMeY0OcPWRBIBXAJ_RsXSPefQpVNs1YX/pub?w=729&amp;h=635">  
   
-* I wanted to use CircuitPython.  Not having the ability to wake up the M0 stopped me....sadly...i.e. I could not do this:
+
+## RTC - CircuitPython's Nemesis 
+I wanted to use CircuitPython.  Not having the ability to wake up the M0 stopped me....sadly...i.e. I could not do this:
 ```
 /********************************************************
   set_rtc
