@@ -1,7 +1,7 @@
 Here is an image of a Moisture Puck:  
 (TBD: Picture of moisture puck).
 # Hardware
-The hardware includes a Feather RFM69HCW and an inexpensive moisture sensor.
+The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an enclosure.  I tried making a robust enclosure on my 3D printer.  However, I was not able to make an enclosure that sufficiently withstood the sun and rain.  
 # Firmware
 The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  
   
