@@ -17,21 +17,26 @@ Thor's little helper
 ![Daily Weather](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/daily_weather.png)
 
 
- The message includes the weather report to give us an idea if we have a chance of the skies providing the watering for us.  After all, we live in the Pacific Northwest.  Here, we are blessed with both an abundant amount of sunshine and rain.  In the future, a notification might go to our irrigation system.  This way, we don't have to get up off our chairs to grow our fruits and vegetables!
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTcqKWz0rjP_o_c2vz3dvcCUpGYfLg5SBWiG4BVq5IpfjdAQTJD9cV66DvwDB49NSuhAvWslo5SPRGT/pub?w=952&amp;h=326">
+The message I send to my husband is similar but doesn't include details about the moisture reading and threshold I set:
+***
+Good Morning, Thor!
+
+
+Planters up front - Unless the weather says otherwise, you should water.
+
+Clear throughout the day.
+
+I put together more detailed weather info.  You can click on the iddy-biddy image to make it bigger.
+
+Please find many things to smile about.
+
+With love,
+Thor's little helper
+***
+The image below gives a high-level overview of the email:
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTcqKWz0rjP_o_c2vz3dvcCUpGYfLg5SBWiG4BVq5IpfjdAQTJD9cV66DvwDB49NSuhAvWslo5SPRGT/pub?w=952&amp;h=326">  
+I have put a moisture puck in one of the planters that are at the front of our house.  At 4AM, the RFM69CHW Feather wakes up and reads the moisture sensor.  After reading the moisture sensor, the Feather sends the reading over RFM69 to a Raspberry Pi.  The Raspberry Pi stores the reading in a database.  At 5AM, a service on the Raspberry Pi wakes up and sends an email message to my gmail.com email and one to my husband, who uses outlook.com.
   
-
-
-
-
-Each planter (P1, P2, P3) has 5 Sensors (S1 through S5).  At 4AM, the sensors take moisture readings.  Each sensor sends the moisture reading to a Raspberry Pi server (server).  The server creates an email that contains an image similar to this:  
-  
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vT48pdTBCHjfA4nnc-QNaXV0LPYUp5CCo06LkXSqV30Ado6FWuxzHetpZbKbjBr-CX0IIBIxKmLgume/pub?w=480&amp;h=360">
- 
-* Red dot: below the threshold for watering. 
-* Green dot: above the threshold for watering.
-  
-TBD: The server's recommendation can get more informed by taking into account a prediction of rain.  For example, the server asks the weather API for weather information.  If there is a > 50% chance of rain, orange dots might replace the color of the red dots in email.
 
 
  
