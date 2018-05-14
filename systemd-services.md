@@ -1,3 +1,7 @@
+I use [systemd](https://en.wikipedia.org/wiki/Systemd) to run the python scripts:
+* start and run the python script that listens for RFM69 data packets from a moisture puck and stores into a database
+* wake up at 5AM and run a python script that creates email messages to me and my husband about whether or not we should water our plants.  
+  
 The systemd services include:
 * [happyday-collect.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-collect.service) - Listen for RFM69 moisture packets coming in from a Moisture Puck.  When a reading comes in, store it in the database.
 * [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service) and [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer) - Send an email at 5AM every day with the "should i water" info in the database.  The moisture pucks should be sending readings in at 4AM.  
