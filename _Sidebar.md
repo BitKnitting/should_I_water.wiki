@@ -1,6 +1,7 @@
 [Home](https://github.com/BitKnitting/should_I_water/wiki)  
 
 [Moisture Puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck)
+* [Solar Powered](https://github.com/BitKnitting/should_I_water/wiki/Solar-Powered)
 
 Raspberry Pi
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
