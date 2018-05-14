@@ -1,8 +1,9 @@
 
 <center><img src="https://docs.google.com/drawings/d/e/2PACX-1vSLICmh9uR_3SFu_krcrWCe5AHRhU0Esla6MUpfaxHlxnEj4SthmrvgNiRCP1X3N6Xq6XVXjHv5bC_6/pub?w=697&amp;h=485"></center>
   
-Here is an image of a Moisture Puck:  
-(TBD: Picture of moisture puck).
+Here are images of a Moisture Puck:    
+![Moisture Puck Enclosure](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/moisture_puck_enclosure.png)
+![moisture puck inside](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/moisture_puck_inside.png)
 # Hardware
 The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an enclosure.  I tried making a robust enclosure on my 3D printer.  However, I was not able to make an enclosure that sufficiently withstood the sun and rain.  
 # Firmware
