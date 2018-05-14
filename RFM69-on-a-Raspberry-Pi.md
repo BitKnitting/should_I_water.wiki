@@ -1,9 +1,9 @@
 # Python Module
-The RFM69_Pi.py module is located at [this GitHub location](https://github.com/BitKnitting/RFM69_pi).
+The RFM69_Pi.py module is located at [this GitHub location](https://github.com/BitKnitting/RFM69_pi).  It is a port of [Tony DiCola's RFM69 Circuit Python library](https://github.com/adafruit/Adafruit_CircuitPython_RFM69) he wrote for Adafruit.  A HUGE THANK YOU TO TONY.
 # What I want to do
 I want to:
 * Communicate between the Feather and the Raspberry Pi over RFM69.
-* Write all code in Python.  
+* Write code in Python.  
   
 My goal is NOT to:
 * Write a generic solution.  Rather the code works for the should_I_water experience.
