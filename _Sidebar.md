@@ -3,7 +3,7 @@
 [Moisture Puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck)
 * [Solar Powered](https://github.com/BitKnitting/should_I_water/wiki/Solar-Powered)
 
-Raspberry Pi
+[Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server)
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
 * [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi)
   * [pHAT Prototype](https://github.com/BitKnitting/should_I_water/wiki/Prototype-RFM69-pHAT)
