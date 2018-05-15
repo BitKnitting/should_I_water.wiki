@@ -4,7 +4,9 @@ The code is located at [this GitHub location](https://github.com/BitKnitting/sho
 ## Collect Moisture Readings  
 When the Raspberry Pi boots up, the [happyday-collect.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-collect.service) starts running.  This systemd service runs [collect_readings_task.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/collect_readings_task.py). This python script listens for  [RFM69 packets](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi) from a [moisture puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck).  When a packet comes in and it is a moisture reading, the server stores the moisture reading into the database.  The moisture puck starts out by getting the current time and the time to wake up and take a reading by sending a TimeInfo packet.  Events that help debug are logged in the should_i_water.log file.
 ## Send email
-Every morning at 5AM, systemd fires [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer).  Happyday-email.timer starts up [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service).  Before running [send_mail_task.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/send_mail_task.py), systemd loads the environment variables listed in environment_siw.  environment_siw is not included in the build because it sets environment variables that contain sensitive information or path information specific to this build.  environment_siw contains the following environment variables:   
+Every morning at 5AM, systemd fires [happyday-email.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.timer).  Happyday-email.timer starts up [happyday-email.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-email.service). 
+### Environment Variables
+Before running [send_mail_task.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/send_mail_task.py), systemd loads the environment variables listed in environment_siw.  environment_siw is not included in the build because it sets environment variables that contain sensitive information or path information specific to this build.  environment_siw contains the following environment variables:   
 ```
 OUTLOOK_USERNAME=you@outlook.com
 OUTLOOK_PASSWORD=thepasswordforyou@outlook.com
@@ -16,3 +18,5 @@ WEATHER_PNG=/home/pi/somedir/weather_images/daily_weather.png
 LOGFILE=/home/pi/somedir/should_i_water/should_i_water.log
 ```
 The environment variables are then used within a python script.  For example, ```OUTLOOK_USERNAME = os.environ.get("OUTLOOK_USERNAME")```
+### Building the Email Message
+The email message is formatted as a multipart MIME.  One part is text.  The text message is created by calling the```build_message()``` function of the ```BuildMessage``` class.  There text can be either summary (i.e.: the second parameter to ```build_message() is True) or detailed (the second parameter is False).
