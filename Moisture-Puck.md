@@ -9,6 +9,22 @@ The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an
 # Firmware
 The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vS6zYysDk-sYO7mGuKIsptws-d8RmVcmiP8wN6_pZ2PlUClvMeY0OcPWRBIBXAJ_RsXSPefQpVNs1YX/pub?w=729&amp;h=635">  
+## Node
+Eventually, I will have moisture pucks at several locations within my front and back yard.  This way, I can water only as needed.  To do this, I identify each moisture puck with a node ID.  Nodes are defined in [reading_model.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/reading_model.py):
+```
+class Node(BaseModel):
+    nodeID = IntegerField()
+    description = CharField(max_length=255)
+    threshold = IntegerField()
+```
+I use the following commands on the Raspberry Pi to see what is in the node table and add a node to the [garden_readings.db](https://github.com/BitKnitting/should_I_water/tree/master/Rasp_Pi_2018/databases):
+```
+$ sqlite3 garden_readings.db
+sqlite> select * from node;
+1|1|Planters up front|180
+sqlite>update node set threshold=190 where id=2
+```
+
 ## Input Pin
 Note:  
 ``` int current_reading = analogRead(A0);  // !!!The moisture sensor must be on this analog pin.!!!```
