@@ -48,7 +48,7 @@ if credentials is None or credentials.invalid:
 ```
 OK.  That covers getting the credentials.  Now I can send the message!....The rest of the gunk in [the test script](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_message_to_gmail.py) was found when googling for several examples.
 # Outlook.com
-One of us uses Outlook.com for email.  It turns out I can use the smtplib that comes with Python to send a mail.  The test script is located [here](https://github.com/BitKnitting/should_I_water/blob/master/mail_test/test_send_mail_to_outlook.py).  I ran into one challenge:
+One of us uses Outlook.com for email.  It turns out I can use the smtplib that comes with Python to send a mail.    I ran into one challenge:
 ```
 ssmtp: 554 5.2.0 STOREDRV.Submission.Exception:SendAsDeniedException.MapiExceptionSendAsDenied; Failed to process message due to a permanent exception with message Cannot submit message. ...,
 ```
