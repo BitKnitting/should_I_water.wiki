@@ -35,7 +35,7 @@ Thor's little helper
 ***
 The image below gives a high-level overview of the email:
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTcqKWz0rjP_o_c2vz3dvcCUpGYfLg5SBWiG4BVq5IpfjdAQTJD9cV66DvwDB49NSuhAvWslo5SPRGT/pub?w=952&amp;h=326">  
-I have put a [moisture puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck) in one of the planters that are at the front of our house.  At 4AM, the RFM69CHW Feather wakes up and reads the moisture sensor.  After reading the moisture sensor, the Feather sends the reading over [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi) to a [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server).  The Raspberry Pi stores the reading in a database.  At 5AM, a service on the Raspberry Pi wakes up and sends an email message to my gmail.com email and one to my husband, who uses outlook.com.
+I have put a [moisture puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck) in one of the planters that are at the front of our house.  At 4AM, the RFM69CHW Feather wakes up and reads the moisture sensor.  After reading the moisture sensor, the Feather sends the reading over [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi) to a [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server).  The Raspberry Pi stores the reading in a database.  At 5AM, a service on the Raspberry Pi wakes up and [sends an email message](https://github.com/BitKnitting/should_I_water/wiki/Send-email) to my gmail.com email and one to my husband, who uses outlook.com.
   
 
 
