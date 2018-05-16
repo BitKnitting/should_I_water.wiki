@@ -25,7 +25,8 @@ I wanted to give us a clear (or perhaps partly cloudy...just kidding...) idea of
 * The chance of rain (from 0 to 100%)
 * The amount of water that would accumulate if it rained (in inches per hour)
 * The amount of cloud cover (from 0 to 100%)
-* The temperature
+* The temperature  
+  
 This way, if the moisture reading said it's the soil needs watering, but there is a high probability of getting significant rain, we can choose to put off watering and let nature take its course.  Knowing the temperature might also alter our gardening activities in our quest for the perfect tomato.
 
 The script I used - [plot_weather_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/plot_weather_lib.py) gets the weather forecast using the [dark sky](https://darksky.net/dev).  Then it uses matplotlib to create plots and the png file.  The png file is saved for use when sending email.
