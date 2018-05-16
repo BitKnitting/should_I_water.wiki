@@ -20,4 +20,12 @@ LOGFILE=/home/pi/somedir/should_i_water/should_i_water.log
 The environment variables are then used within a python script.  For example, ```OUTLOOK_USERNAME = os.environ.get("OUTLOOK_USERNAME")```
 ### Building the Email Message
 The email message is formatted as a multipart MIME.  One part is text.  The text message is created by calling the```build_message()``` function of the ```BuildMessage``` class.  There text can be either summary (i.e.: the second parameter to ```build_message() is True) or detailed (the second parameter is False).  The [Home page](https://github.com/BitKnitting/should_I_water/wiki) of this wiki shows an example of a detailed message.  The detailed message contains info about the specific moisture reading and what the threshold value to determine whether the soil should be watered.  The threshold for a moisture puck can be set in the database.  I use [Sqlite commands](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck#node) to add threshold information for a node.  The summary message does not include details of moisture puck readings.  That suits my husband just fine.
-### Building the Weather Image
+### Visualize Weather Forecast
+I wanted to give us a clear (or perhaps partly cloudy...just kidding...) idea of what we should expect given [dark sky's](https://darksky.net/dev) forecasting.  The info includes hourly reports on:
+* The chance of rain (from 0 to 100%)
+* The amount of water that would accumulate if it rained (in inches per hour)
+* The amount of cloud cover (from 0 to 100%)
+* The temperature
+This way, if the moisture reading said it's the soil needs watering, but there is a high probability of getting significant rain, we can choose to put off watering and let nature take its course.  Knowing the temperature might also alter our gardening activities in our quest for the perfect tomato.
+
+The script I used - [plot_weather_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/plot_weather_lib.py) gets the weather forecast using the [dark sky](https://darksky.net/dev).  Then it uses matplotlib to create plots and the png file.  The png file is saved for use when sending email.
