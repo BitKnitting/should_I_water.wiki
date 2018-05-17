@@ -1,5 +1,4 @@
-At around 5AM each morning, I send an email to myself and my husband.  The email contains text similar to:  
-I use gmail.  My husband uses Outlook.  Sadly, sending mail is not as simple as I thought it would be.
+At around 5AM each morning, I send an email to myself and my husband.  I use gmail.  My husband uses Outlook.  Sadly, sending mail is not as simple as I thought it would be.
 # Gmail
 I ended up using [Google's mail apis](https://developers.google.com/gmail/api/quickstart/python).  I did this because of the scary message I would get when I didn't:  
 ![gmail blocked sign-in](https://it.brown.edu/sites/it/files/Gtemp_BlockedSignInAttempt_0.jpg)  
