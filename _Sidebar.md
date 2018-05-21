@@ -2,6 +2,7 @@
 
 [Moisture Puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck)
 * [Solar Powered](https://github.com/BitKnitting/should_I_water/wiki/Solar-Powered)
+* [Power Sensor using GPIO](https://github.com/BitKnitting/should_I_water/wiki/Power-Sensor-Using-GPIO)
 
 [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server)
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
