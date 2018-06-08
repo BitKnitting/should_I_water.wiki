@@ -1,4 +1,4 @@
-The water puck uses a Feather with RFM69 to receive watering directions from the Rasp Pi.  
+The water puck uses a Feather with RFM69 to receive watering directions from the [Rasp Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server).  
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vSE6n1UaxYWPtDIyhhxWWyQqNFTnfEUvlyolKybNFFTfgVvE4AXKJYaBkge-2SeayMx7WUuz0lrf88y/pub?w=960&amp;h=720">  
 There are three irrigation areas in my backyard.  Each area has tubing set up for drip irrigation.  Water flows from the outdoor spigot - which is letting the water through - to the valves.
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTIbcKw2J-MWFXeqc-z7dXG0U_NE0oU-HRTVcHUV6CJGJjf0CH_7v_OFr1BpoP8A6NyzJc-XIH816WO/pub?w=881&amp;h=537">  
