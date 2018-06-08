@@ -5,6 +5,7 @@
 * [Power Sensor using GPIO](https://github.com/BitKnitting/should_I_water/wiki/Power-Sensor-Using-GPIO)  
   
 [Water Puck]
+* [Power](https://github.com/BitKnitting/should_I_water/wiki/Power)
 
 [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server)
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
