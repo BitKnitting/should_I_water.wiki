@@ -1,5 +1,6 @@
-During the summer, we grow a lot of herbs, fruits, and vegetables.  Thanks to the wonders of technology, we can be EVEN LAZIER than we already are when it comes to watering!  The goal of the should_I_water project is to notify us whether we need to water our plants.  In our current implementation, notification exists as a daily email message sent to me and my husband.  The email message tells us whether it recommends watering as well as the daily weather report.   
-
+During the summer, we grow a lot of herbs, fruits, and vegetables.  Thanks to the wonders of technology, we can be EVEN LAZIER than we already are when it comes to watering!  Using our handy-dandy "should-i-water" experience:
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTOUbj5_cMzQh_ef-JvZFi6wVNJvBbUqVCy2iZ7hb3Of4HmKz5TCOqfhtbRfLnLBSu0BpOo79LTcC8h/pub?w=960&amp;h=720">
+our plants can be automatically refreshed through moisture and water pucks.  In addition, we can choose to get a daily report delivered to our email address.  
 Here is an example email:  
 ***
 Good Morning, Margaret!  
