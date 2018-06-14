@@ -40,8 +40,7 @@ Thor's little helper
 At 5AM, a service on the Raspberry Pi wakes up and [sends an email message](https://github.com/BitKnitting/should_I_water/wiki/Send-email) to my gmail.com email and one to my husband, who uses outlook.com.  
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTcqKWz0rjP_o_c2vz3dvcCUpGYfLg5SBWiG4BVq5IpfjdAQTJD9cV66DvwDB49NSuhAvWslo5SPRGT/pub?w=952&amp;h=326">
 
-  
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTOUbj5_cMzQh_ef-JvZFi6wVNJvBbUqVCy2iZ7hb3Of4HmKz5TCOqfhtbRfLnLBSu0BpOo79LTcC8h/pub?w=960&amp;h=720">
+
 
   
 
