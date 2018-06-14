@@ -7,7 +7,7 @@ Here are images of a Moisture Puck:
 # Hardware
 The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an enclosure.  I tried making a robust enclosure on my 3D printer.  However, I was not able to make an enclosure that sufficiently withstood the sun and rain.  
 # Firmware
-The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  
+The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  Here is a generalized view of the code flow:
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vS6zYysDk-sYO7mGuKIsptws-d8RmVcmiP8wN6_pZ2PlUClvMeY0OcPWRBIBXAJ_RsXSPefQpVNs1YX/pub?w=729&amp;h=635">  
 ## Node
 Eventually, I will have moisture pucks at several locations within my front and back yard.  This way, I can water only as needed.  To do this, I identify each moisture puck with a node ID.  Nodes are defined in [reading_model.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/reading_model.py):
