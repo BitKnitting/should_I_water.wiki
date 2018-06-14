@@ -1,6 +1,5 @@
-During the summer, we grow a lot of herbs, fruits, and vegetables.  Thanks to the wonders of technology, we can be EVEN LAZIER than we already are when it comes to watering!  Using our handy-dandy "should-i-water" experience:
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTOUbj5_cMzQh_ef-JvZFi6wVNJvBbUqVCy2iZ7hb3Of4HmKz5TCOqfhtbRfLnLBSu0BpOo79LTcC8h/pub?w=960&amp;h=720">
-our plants can be automatically refreshed through moisture and water pucks.  In addition, we can choose to get a daily report delivered to our email address.  
+During the summer, we grow a lot of herbs, fruits, and vegetables.  Thanks to the wonders of technology, we can be EVEN LAZIER than we already are when it comes to watering!  Using our handy-dandy "should-i-water" experience, our plants can be automatically watered by using the handy-dandy water and moisture pucks.  Additionally, we can choose to get a daily report delivered to our email address.  
+    
 Here is an example email:  
 ***
 Good Morning, Margaret!  
@@ -34,9 +33,11 @@ Please find many things to smile about.
 With love,
 Thor's little helper
 ***
-The image below gives a high-level overview of the email:
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTcqKWz0rjP_o_c2vz3dvcCUpGYfLg5SBWiG4BVq5IpfjdAQTJD9cV66DvwDB49NSuhAvWslo5SPRGT/pub?w=952&amp;h=326">  
-I have put a [moisture puck](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck) in one of the planters that are at the front of our house.  At 4AM, the RFM69CHW Feather wakes up and reads the moisture sensor.  After reading the moisture sensor, the Feather sends the reading over [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi) to a [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server).  The Raspberry Pi stores the reading in a database.  At 5AM, a service on the Raspberry Pi wakes up and [sends an email message](https://github.com/BitKnitting/should_I_water/wiki/Send-email) to my gmail.com email and one to my husband, who uses outlook.com.
+
+
+[Moisture pucks](https://github.com/BitKnitting/should_I_water/wiki/Moisture-Puck) are put in each watering zone.  in one of the planters that are at the front of our house.  At 4AM, the RFM69CHW Feather wakes up and reads the moisture sensor.  After reading the moisture sensor, the Feather sends the reading over [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi) to a [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server).  The Raspberry Pi stores the reading in a database.  At 5AM, a service on the Raspberry Pi wakes up and [sends an email message](https://github.com/BitKnitting/should_I_water/wiki/Send-email) to my gmail.com email and one to my husband, who uses outlook.com.  
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTOUbj5_cMzQh_ef-JvZFi6wVNJvBbUqVCy2iZ7hb3Of4HmKz5TCOqfhtbRfLnLBSu0BpOo79LTcC8h/pub?w=960&amp;h=720">
+
   
 
 
