@@ -6,5 +6,8 @@ happyday-collect.service runs [collect_reading_tasks.py](https://github.com/BitK
 This entry in the moisturepucks tables says the moisture puck whose node id = 1 has a description of "Strawberries".   The threshold value is 185.  The description identifies where the moisture puck is located. It can be any text string. It is used in the mail message.  With a threshold of 185, the last reading would tell should_i_water that it doesn't need to water because the reading of 220 > 185.   
   
 The third table in the database is the valves table:
+
+
+
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vShxh6oRKV1Og3dfBjdc4oAHwfBkAzVWXR6EspvDZqHF0DogumpjezHx7TBf14L59XeDc4FSy5MBiUh/pub?w=770&amp;h=100">
 
