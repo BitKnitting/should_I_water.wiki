@@ -7,5 +7,5 @@ This entry in the moisturepucks tables says the moisture puck whose node id = 1 
   
 The third table in the database is the valves table:
 
-
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTgcXY8Wjwf6eq3B5SPxW3chQYOT33DjeO06Z6NVjU0PsJHF8cRndY2kFpqa3dynDuBYwg54NQuGDGU/pub?w=960&amp;h=720">
 
