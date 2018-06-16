@@ -1,0 +1,5 @@
+The [happyday-collect.service](https://github.com/BitKnitting/should_I_water/wiki/systemd-services) collects moisture readings and stores them into the reading table of the garden_readings.db SQLite database.  
+<p align="center" ><img src="https://docs.google.com/drawings/d/e/2PACX-1vS0qjWbADczDMLK9kJKcBoVH9oQdoXHHBO1wrkVpyJWRgeCVc0prIH5KaiZLoQdTITC6lSJjHXJvrLw/pub?w=500"></p>    
+  
+happyday-collect.service runs [collect_reading_tasks.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/collect_readings_task.py).  collect_readings_task.py relies on the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module to collect
+
