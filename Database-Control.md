@@ -9,5 +9,5 @@ The third table in the database is the valves table:
 
 <p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vTgcXY8Wjwf6eq3B5SPxW3chQYOT33DjeO06Z6NVjU0PsJHF8cRndY2kFpqa3dynDuBYwg54NQuGDGU/pub?w=600"></p>
   
-The internal method ```_water_if_needed(self,measurement)``` of the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module uses the valves table to determine which valves to tell the watering puck responsible for the moisture pucks to turn on and for how many minutes.
+The internal method ```_water_if_needed(self,measurement)``` of the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module uses the valves table to determine which valves to tell the watering puck responsible for the moisture pucks to turn on and for how many minutes. The valve ids are defined within the moisture puck's firmware.
 
