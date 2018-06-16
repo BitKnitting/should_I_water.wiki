@@ -12,6 +12,7 @@
 * [RFM69](https://github.com/BitKnitting/should_I_water/wiki/RFM69-on-a-Raspberry-Pi)
   * [pHAT Prototype](https://github.com/BitKnitting/should_I_water/wiki/Prototype-RFM69-pHAT)
   * [SPI](https://github.com/BitKnitting/should_I_water/wiki/Installing-SPI)
+* [Database Control](https://github.com/BitKnitting/should_I_water/wiki/Database-Control)
 * Scripts
   * [Using environment variables](https://github.com/BitKnitting/should_I_water/wiki/Environment-Variables)
   * [Collect Moisture Readings](https://github.com/BitKnitting/should_I_water/wiki/Receive-and-Store-Moisture-Readings-on-the-Raspberry-Pi)  
