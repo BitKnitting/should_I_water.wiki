@@ -6,6 +6,7 @@ Here are images of a Moisture Puck:
 ![moisture puck inside](https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/moisture_puck_inside.png)
 # Hardware
 The hardware includes a Feather RFM69HCW, an inexpensive moisture sensor, and an enclosure.  I tried making a robust enclosure on my 3D printer.  However, I was not able to make an enclosure that sufficiently withstood the sun and rain.  
+**UPDATE NOTE: After watching Andreas Spiess' video, [_"Why most Arduino Soil Moisture Sensors suck"_](https://www.youtube.com/watch?v=udmJyncDvw0), I ordered some capacitive touch moisture sensors.  I am currently using the first type of moisture sensor Andreas discusses.**
 # Firmware
 The Arduino source code is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/MoisturePuck_2018/MoisturePuck_2018/MoisturePuck_2018.ino).  Here is a generalized view of the code flow:
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vS6zYysDk-sYO7mGuKIsptws-d8RmVcmiP8wN6_pZ2PlUClvMeY0OcPWRBIBXAJ_RsXSPefQpVNs1YX/pub?w=729&amp;h=635">  
