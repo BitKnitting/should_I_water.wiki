@@ -1,5 +1,5 @@
 # Python Module
-The RFM69_Pi.py module is located at [this GitHub location](https://github.com/BitKnitting/RFM69_pi).  It is a port of [Tony DiCola's RFM69 Circuit Python library](https://github.com/adafruit/Adafruit_CircuitPython_RFM69) he wrote for Adafruit.  A HUGE THANK YOU TO TONY.
+The RFM69_Pi.py module is located at [this GitHub location](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/RFM69_lib.py).  It is a port of [Tony DiCola's RFM69 Circuit Python library](https://github.com/adafruit/Adafruit_CircuitPython_RFM69) he wrote for Adafruit.  A HUGE THANK YOU TO TONY.
 # What I want to do
 I want to:
 * Communicate between the Feather and the Raspberry Pi over RFM69.
