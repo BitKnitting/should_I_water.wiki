@@ -1,4 +1,6 @@
 # Resources
+## Rectifiers
+* [Afrotechmod's excellend YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
 * Background on the electronics behind a rectifier - [EEVBlog #490 Peak Detector Circuit](https://www.youtube.com/watch?v=jllsqRWhjGM&t=915s).  The rectifier's job is to take in AC and transform it into DC.  DC can then be fed into the DC-DC Buck converter.
 
 # Hardware Components
