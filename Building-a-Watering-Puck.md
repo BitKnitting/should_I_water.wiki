@@ -23,9 +23,7 @@ The valve will take in the 24VAC from the adapter.  But a 24VAC adapter will not
 There are two components we will use:
 * a DC-DC Buck converter.
 * a rectifier.
-### Rectifier
-We'll be implementing a full-wave rectifier.
-#### Smoothing the WAVE
+### Smoothing the WAVE with a Rectifier
 This image describes the difference our electronic devices "get" when they are either AC or DC:
 <p align="center"><img src="http://2.bp.blogspot.com/-aFfzp0Ygf44/VmblquWSCgI/AAAAAAAAA4E/PxBiUqzmG98/s320/Capture2.JPG" alt="text" width=400></p>   
   
