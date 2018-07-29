@@ -25,4 +25,11 @@ There are two components we will use:
 * a rectifier.
 ### Rectifier
 We'll be implementing a full-wave rectifier.
+#### Smoothing the WAVE
+This image describes the difference our electronic devices "get" when they are either AC or DC:
+<p align="center"><img src="http://2.bp.blogspot.com/-aFfzp0Ygf44/VmblquWSCgI/AAAAAAAAA4E/PxBiUqzmG98/s320/Capture2.JPG" alt="text" width=400></p>   
+  
+The 24VAC adapter comes into a device with those awesome peaks and valleys.  DC current comes in flat.  So the first step is to transform this wave into a flat line.  The "best" way I have found for this project is to string up 4 diodes and a capacitor like this:
+
+
 
