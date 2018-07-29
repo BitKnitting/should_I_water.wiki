@@ -27,7 +27,30 @@ There are two components we will use:
 This image describes the difference our electronic devices "get" when they are either AC or DC:
 <p align="center"><img src="http://2.bp.blogspot.com/-aFfzp0Ygf44/VmblquWSCgI/AAAAAAAAA4E/PxBiUqzmG98/s320/Capture2.JPG" alt="text" width=400></p>   
   
-The 24VAC adapter comes into a device with those awesome peaks and valleys.  DC current comes in flat.  So the first step is to transform this wave into a flat line.  The "best" way I have found for this project is to string up 4 diodes and a capacitor like this:
+The 24VAC adapter comes into a device with those awesome peaks and valleys.  DC current comes in flat.  So the first step is to transform this wave into a flat line. 
+#### Getting a Straight Line of Current
+Step one is to set up a full-wave rectifier with four diodes.
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/fullWaveRectifier.png" alt="text" width=400></p>    
+  
+#### Keeping the Current Straight
+We need a capacitor to keep the current straight. So what size should it be?  Using the formula:
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/formulaForCurrent.png" alt="text" width=400></p>    
+   
+* I = .035A.  From previous tests, I'm putting the amount of current used by the Feather as 35mA.  
+* t = 1/120 Hz (full-wave) = .0083 s
+* I'll use 1V for ripple.  I recall I saw this used in other similar DIY projects.  I'm not an expert and it has been awhile...but for now...
+ 
+C = .035*.0083/1 = .0002905 = 291µF.
+
+So we need a capacitory that is >= 291 µF.  We'll also need it to spec'd to handle >= 40V.  
+Here are the parts I have on hand:  
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/PartsOnHand.jpg" alt="text" width=400></p>   
+  
+Maybe not what I would use if I was going to a parts store, but good enough:
+* 3 50V 100µF caps
+* one prototype board
+* 4 1N4007 diodes
+* a terminal block I am cutting such that each end of the proto board has 2 wire connections
 
 
 
