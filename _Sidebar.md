@@ -20,4 +20,5 @@
   * [Build Weather Plots](https://github.com/BitKnitting/should_I_water/wiki/Build-Weather-Plot)
   * [Send Mail](https://github.com/BitKnitting/should_I_water/wiki/Send-email)
 * [systemd services](https://github.com/BitKnitting/should_I_water/wiki/systemd-services)
+* Evolution 1: [Water plants twice a day](https://github.com/BitKnitting/should_I_water/wiki/Evolution-1:-Water-Twice-Daily)
 
