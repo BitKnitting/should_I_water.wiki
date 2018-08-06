@@ -52,5 +52,7 @@ Maybe not what I would use if I was going to a parts store, but good enough:
 * 4 1N4007 diodes
 * a terminal block I am cutting such that each end of the proto board has 2 wire connections
 
+After soldering the diodes into a full-wave rectifier and attaching the capacitors in paralle
+
 
 
