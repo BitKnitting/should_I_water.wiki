@@ -1,3 +1,6 @@
+Both the Feather and the solenoids on the Valve start with a 24VAC power source. A 24VAC power source is standard for the Orbit solenoid controlled valves that I am using.  
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTIbcKw2J-MWFXeqc-z7dXG0U_NE0oU-HRTVcHUV6CJGJjf0CH_7v_OFr1BpoP8A6NyzJc-XIH816WO/pub?w=881&amp;h=537">  
+
 # Resources
 ## Rectifiers
 * [Afrotechmod's excellent YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
