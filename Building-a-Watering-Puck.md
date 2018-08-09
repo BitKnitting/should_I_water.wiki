@@ -1,6 +1,7 @@
 # Resources
 ## Rectifiers
-* [Afrotechmod's excellend YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
+* [Afrotechmod's excellent YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
+* [Awesome Instructable building a Full Wave Rectifier](https://www.instructables.com/id/Make-A-Bridge-Rectifier-From-Diodes/) by Bits4Bots.
 * Background on the electronics behind a rectifier - [EEVBlog #490 Peak Detector Circuit](https://www.youtube.com/watch?v=jllsqRWhjGM&t=915s).  The rectifier's job is to take in AC and transform it into DC.  DC can then be fed into the DC-DC Buck converter.
 
 # Hardware Components
@@ -23,17 +24,17 @@ The valve will take in the 24VAC from the adapter.  But a 24VAC adapter will not
 There are two components we will use:
 * a DC-DC Buck converter.
 * a rectifier.
-### Smoothing the WAVE with a Rectifier
-This image describes the difference our electronic devices "get" when they are either AC or DC:
+### AC to DC
 <p align="center"><img src="http://2.bp.blogspot.com/-aFfzp0Ygf44/VmblquWSCgI/AAAAAAAAA4E/PxBiUqzmG98/s320/Capture2.JPG" alt="text" width=400></p>   
   
-The 24VAC adapter comes into a device with those awesome peaks and valleys.  DC current comes in flat.  So the first step is to transform this wave into a flat line. 
-#### Getting a Straight Line of Current
-Step one is to set up a full-wave rectifier with four diodes.
-<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/fullWaveRectifier.png" alt="text" width=400></p>    
+The 24VAC adapter comes into a device with those awesome AC peaks and valleys.  DC current comes in flat.  The first step is to transform these +/- peaks into a flat line. 
+#### Step 1 - Flat Line
+We start by setting up a __full-wave bridge__  rectifier with four diodes.
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/fullWaveRectifier.png" alt="text" width=400></p>   
   
-#### Keeping the Current Straight
-We need a capacitor to keep the current straight. So what size should it be?  Using the formula:
+[The Instructable about building a Full Wave Rectifier](https://www.instructables.com/id/Make-A-Bridge-Rectifier-From-Diodes/) by Bits4Bots makes putting together a full-wave rectifier easy peasy. 
+
+We add in a capacitor to keep the voltage at a constant value when a load is added to the circuit. But what size should it be?  Using the formula:
 <p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/formulaForCurrent.png" alt="text" width=400></p>    
    
 * I = .035A.  From previous tests, I'm putting the amount of current used by the Feather as 35mA.  
@@ -42,17 +43,19 @@ We need a capacitor to keep the current straight. So what size should it be?  Us
  
 C = .035*.0083/1 = .0002905 = 291µF.
 
-So we need a capacitory that is >= 291 µF.  We'll also need it to spec'd to handle >= 40V.  
-Here are the parts I have on hand:  
-<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/PartsOnHand.jpg" alt="text" width=400></p>   
+So we need a capacitory that is >= 291 µF.  We'll also need it to spec'd to handle >= 40V.   
   
-Maybe not what I would use if I was going to a parts store, but good enough:
-* 3 50V 100µF caps
+__Parts Used:__
+* 1 50V 330µF caps
 * one prototype board
 * 4 1N4007 diodes
-* a terminal block I am cutting such that each end of the proto board has 2 wire connections
+#### ~ 30VDC -> 3.3VDC
+The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.
 
-After soldering the diodes into a full-wave rectifier and attaching the capacitors in paralle
+
+
+
+
 
 
 
