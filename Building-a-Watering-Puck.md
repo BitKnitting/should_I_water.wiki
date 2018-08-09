@@ -44,8 +44,8 @@ __Parts Used:__
 * 1 50V 330µF cap
 * 1 prototype board
 * 4 1N4007 diodes
-#### ~ 30VDC -> 3.3VDC
-The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.
+#### Step 2: 3.3VDC
+The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.  I am using A [Drok DC-DC Buck Converter](https://amzn.to/2vx0lAN).
 
 
 
