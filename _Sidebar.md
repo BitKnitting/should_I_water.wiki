@@ -5,8 +5,8 @@
 * [Power Sensor using GPIO](https://github.com/BitKnitting/should_I_water/wiki/Power-Sensor-Using-GPIO)  
   
 [Water Puck](https://github.com/BitKnitting/should_I_water/wiki/Water-Puck)
-* [Providing 24VAC and 3.3VAC Power](https://github.com/BitKnitting/should_I_water/wiki/Providing-24VAC-and-3.3VDC)
-* [Power](https://github.com/BitKnitting/should_I_water/wiki/Power)
+* [24VAC and 3.3VAC Power](https://github.com/BitKnitting/should_I_water/wiki/Providing-24VAC-and-3.3VDC)
+
 
 [Raspberry Pi](https://github.com/BitKnitting/should_I_water/wiki/Raspberry-Pi-Server)
 * [Installation](https://github.com/BitKnitting/should_I_water/wiki/Installing-Raspberry-PI)
