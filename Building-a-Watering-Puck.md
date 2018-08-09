@@ -11,12 +11,7 @@ The hardware components include:
 * a [24V Orbit Valve](https://amzn.to/2LxMhBi) - You can get either male or female threaded.
 * a [24V adapter](https://www.amazon.com/gp/product/B000VRYVYS/ref=oh_aui_search_detailpage?ie=UTF8&psc=1).
 * Some type of enclosure.  I don't have any one set thing.  I keep going back and forth between some enclosure I 3D Print and some box I found around the house that (seems?) is empty.
-## Power To The Feather (3.3VDC)
-* an [Adafruit Feather M0 RFM69HCW-915 MHz](https://www.adafruit.com/product/3176) - The Feather listens for commands to start watering (which includes info on how many minutes).  When it gets a start watering command, it turns on the valve. 
-* Stuff to power the Feather from the 24VAC adapter.
-  * a [DC-DC Buck Converter](https://amzn.to/2LvuZVb) to take the ~33-40VDC (That happens after rectifying the 24VAC) down to 3.3VDC.
-  * a rectifier circuit I put together (explained below).  That means some electronics parts and a prototype board.  If you DIY electronic circuits, you may have the stuff you need.  I'll list what I used later.   
-
+## Power To The Feather (3.3VDC)   
 <p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/watering_puck_power.png" alt="text" width=600></p>   
   
 There are two components we will use:
