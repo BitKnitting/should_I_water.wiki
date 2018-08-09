@@ -3,6 +3,12 @@
 * [Afrotechmod's excellent YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
 * [Awesome Instructable building a Full Wave Rectifier](https://www.instructables.com/id/Make-A-Bridge-Rectifier-From-Diodes/) by Bits4Bots.
 * Background on the electronics behind a rectifier - [EEVBlog #490 Peak Detector Circuit](https://www.youtube.com/watch?v=jllsqRWhjGM&t=915s).  The rectifier's job is to take in AC and transform it into DC.  DC can then be fed into the DC-DC Buck converter.
+# Overview
+The diagram below shows the ins-and-outs of the components that go into:
+* a 24VAC providing power to 3.3VDC components.
+* a relay switch to control turning the water valve on/off through software:      
+<p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vTT3kYPfvVSVrtEu7ySXBAidllYblvpGTP1wkWt59H8fsGXaR2BBWdwVW6uKTFjouyfKT6sD-v9ccxp/pub?w=889&h=457" alt="text" width=500></p> 
+
 
 # Hardware Components
 The hardware components include:
@@ -45,7 +51,9 @@ __Parts Used:__
 * 1 prototype board
 * 4 1N4007 diodes
 #### Step 2: 3.3VDC
-The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.  I am using A [Drok DC-DC Buck Converter](https://amzn.to/2vx0lAN).
+The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.  I am using A [Drok DC-DC Buck Converter](https://amzn.to/2vx0lAN).  
+## Switch
+At the request of a level change of a GPIO pin on the Feather, the relay turns on/off the 24VAC.  When the 24VAC power is on, the valve is opened and irrigation begins.
 
 
 
