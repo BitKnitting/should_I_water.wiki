@@ -1,6 +1,14 @@
 Both the Feather and the solenoids on the Valve start with a 24VAC power source. A 24VAC power source is standard for the Orbit solenoid controlled valves that I am using.  
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTIbcKw2J-MWFXeqc-z7dXG0U_NE0oU-HRTVcHUV6CJGJjf0CH_7v_OFr1BpoP8A6NyzJc-XIH816WO/pub?w=881&amp;h=537">  
-
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTIbcKw2J-MWFXeqc-z7dXG0U_NE0oU-HRTVcHUV6CJGJjf0CH_7v_OFr1BpoP8A6NyzJc-XIH816WO/pub?w=881&amp;h=537">   
+* 24VAC Powers the valve(s), and so is input into the relay.
+* 3.3V Powers the Feather.
+# 24VAC  to 3.3VDC
+We go from 24VAC to 3.3VDC in two steps:
+* Smooth AC to DC using a Full-Wave Bridge Rectifier.
+* Step voltage down from 24V to 3.3V using a DC-DC Buck Converter.
+### Rectifier
+We'll be using a prototype board with:
+* 4 diodes
 # Resources
 ## Rectifiers
 * [Afrotechmod's excellent YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
@@ -23,9 +31,13 @@ The hardware components include:
 ## Power To The Feather (3.3VDC)   
 <p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/watering_puck_power.png" alt="text" width=600></p>   
   
+The full-wave rectifier we'll be building is the one in [the DIY Full Wave (Bridge) Rectifier Project Youtube video](https://www.youtube.com/watch?v=xz2CopIS4e8).  Here's what it looks like:
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/DIY_Full_Wave_Rectifier.png" alt="text" width=400></p> 
 There are two components we will use:
-* a rectifier.
-* a DC-DC Buck converter.
+* 1 50V 330µF cap
+* 1 prototype board
+* 4 1N4007 diodes
+Note: To determine the
 
 ### Rectifier
 A rectifier converts AC to DC Voltage.
