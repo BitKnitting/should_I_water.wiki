@@ -1,14 +1,23 @@
-Both the Feather and the solenoids on the Valve start with a 24VAC power source. A 24VAC power source is standard for the Orbit solenoid controlled valves that I am using.  
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTIbcKw2J-MWFXeqc-z7dXG0U_NE0oU-HRTVcHUV6CJGJjf0CH_7v_OFr1BpoP8A6NyzJc-XIH816WO/pub?w=881&amp;h=537">   
-* 24VAC Powers the valve(s), and so is input into the relay.
-* 3.3V Powers the Feather.
-# 24VAC  to 3.3VDC
+The valves are powered by 24VAC.  We will use this power supply to run our 3.3VDC Feather.
+
 We go from 24VAC to 3.3VDC in two steps:
 * Smooth AC to DC using a Full-Wave Bridge Rectifier.
 * Step voltage down from 24V to 3.3V using a DC-DC Buck Converter.
 ### Rectifier
-We'll be using a prototype board with:
-* 4 diodes
+
+__Parts Used:__
+* 1 50V 330µF cap
+* 1 prototype board
+* 4 1N4007 diodes  
+To calculate the size of the capacitor, we use the formula:
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/formulaForCurrent.png" alt="text" width=400></p>    
+   
+* I = .035A.  From previous tests, I'm putting the amount of current used by the Feather as 35mA.  
+* t = 1/120 Hz (full-wave) = .0083 s
+* I'll use 1V for ripple.  I recall I saw this used in other similar DIY projects.  I'm not an expert and it has been awhile...but for now...
+
+
+
 # Resources
 ## Rectifiers
 * [Afrotechmod's excellent YouTube video on rectifiers](https://www.youtube.com/watch?v=cyhzpFqXwdA)
@@ -61,10 +70,7 @@ C = .035*.0083/1 = .0002905 = 291µF.
 
 So we need a capacitory that is >= 291 µF.  We'll also need it to spec'd to handle >= 40V.   
   
-__Parts Used:__
-* 1 50V 330µF cap
-* 1 prototype board
-* 4 1N4007 diodes
+
 #### Step 2: 3.3VDC
 The Feather is powered by a 3.3V power source.  Now that we have a constant voltage, we need to turn it down to 3.3V.  We'll do this with a DC-DC Buck Regulator.  I am using A [Drok DC-DC Buck Converter](https://amzn.to/2vx0lAN).  
 ## Switch
