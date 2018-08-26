@@ -18,14 +18,21 @@ I made a watering puck for our front yard plants.  Adding a watering puck means 
 ```
 sqlite> select sql from sqlite_master where type = 'table' and tbl_name='valves';
 CREATE TABLE "valves" ("id" INTEGER NOT NULL PRIMARY KEY, "valveID" INTEGER NOT NULL, "moisturePuckID" INTEGER NOT NULL, "wateringPuckID" INTEGER NOT NULL, "description" VARCHAR(255) NOT NULL, "watering_time" INTEGER NOT NULL)
-
+```
 
 [A SQLite Insert Tutorial](http://www.sqlitetutorial.net/sqlite-insert/) provides us guidance on the SQLite command we'll use:  
   
 ```
 INSERT INTO valves (valveID,moisturePuckID,wateringPuckID,description,watering_time) VALUES (103,2,5,'front yard',8);
 ```
+Now our valves table looks like:  
   
+```
+sqlite> select * from valves;
+1|102|1|4|Strawberries|8
+2|101|1|4|Flowers near pond|8
+3|103|2|5|front yard|8
+```  
 The internal method ```_water_if_needed(self,measurement)``` of the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module uses the valves table to determine which valves to tell the watering puck responsible for the moisture pucks to turn on and for how many minutes. The valve ids are defined within the moisture puck's firmware.
 
   
