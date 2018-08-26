@@ -4,10 +4,17 @@ The [happyday-collect.service](https://github.com/BitKnitting/should_I_water/wik
 happyday-collect.service runs [collect_reading_tasks.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/collect_readings_task.py).  collect_readings_task.py relies on the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module to collect and store moisture readings.  While storing the readings, the script checks to see if the reading is below the threshold set in the moisture_pucks table:
 <p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vSkSNEMak_CMvkW_AJxkzAomsECxn77g4VuNCPuHfNVP-uK-GN82ut0uiXtq7SpkVC3j2R7rbaQHSQb/pub?w=282&amp;h=100"></p>  
 This entry in the moisturepucks tables says the moisture puck whose node id = 1 has a description of "Strawberries".   The threshold value is 185.  The description identifies where the moisture puck is located. It can be any text string. It is used in the mail message.  With a threshold of 185, the last reading would tell should_i_water that it doesn't need to water because the reading of 220 > 185.   
+# Adding Watering Pucks
+I made a watering puck for our front yard plants.  Adding a watering puck means we need to add a row to the valves table:    
   
-The third table in the database is the valves table:
+<p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vTgcXY8Wjwf6eq3B5SPxW3chQYOT33DjeO06Z6NVjU0PsJHF8cRndY2kFpqa3dynDuBYwg54NQuGDGU/pub?w=600"></p>  
 
-<p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vTgcXY8Wjwf6eq3B5SPxW3chQYOT33DjeO06Z6NVjU0PsJHF8cRndY2kFpqa3dynDuBYwg54NQuGDGU/pub?w=600"></p>
+## Adding a Row
+* Go into the folder that has the garden_readings.db.  On my Raspberry Pi, this is  ```$HOME/myLadybugHelper/databases```.  
+* Open up the database: ```sqlite3 garden_readings.db```.
+* (optional) Look at the contents of the valves table: ```select * from valves;```.
+* Add a row for the watering puck.  Since this watering puck is at a different set of valves, it has a unique node ID.  I randomly choose 5 for the node ID.
   
 The internal method ```_water_if_needed(self,measurement)``` of the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module uses the valves table to determine which valves to tell the watering puck responsible for the moisture pucks to turn on and for how many minutes. The valve ids are defined within the moisture puck's firmware.
 
+  
