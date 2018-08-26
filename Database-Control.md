@@ -13,7 +13,18 @@ I made a watering puck for our front yard plants.  Adding a watering puck means 
 * Go into the folder that has the garden_readings.db.  On my Raspberry Pi, this is  ```$HOME/myLadybugHelper/databases```.  
 * Open up the database: ```sqlite3 garden_readings.db```.
 * (optional) Look at the contents of the valves table: ```select * from valves;```.
-* Add a row for the watering puck.  Since this watering puck is at a different set of valves, it has a unique node ID.  I randomly choose 5 for the node ID.
+* Add a row for the watering puck.  Since this watering puck is at a different set of valves, it has a unique node ID.  I randomly choose 5 for the node ID. To add a row, we'll need to know the column names:   
+  
+```
+sqlite> select sql from sqlite_master where type = 'table' and tbl_name='valves';
+CREATE TABLE "valves" ("id" INTEGER NOT NULL PRIMARY KEY, "valveID" INTEGER NOT NULL, "moisturePuckID" INTEGER NOT NULL, "wateringPuckID" INTEGER NOT NULL, "description" VARCHAR(255) NOT NULL, "watering_time" INTEGER NOT NULL)
+
+
+[A SQLite Insert Tutorial](http://www.sqlitetutorial.net/sqlite-insert/) provides us guidance on the SQLite command we'll use:  
+  
+```
+INSERT INTO valves (valveID,moisturePuckID,wateringPuckID,description,watering_time) VALUES (103,2,5,'front yard',8);
+```
   
 The internal method ```_water_if_needed(self,measurement)``` of the [handle_moisture_packets_lib.py](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/libs/handle_moisture_packets_lib.py) module uses the valves table to determine which valves to tell the watering puck responsible for the moisture pucks to turn on and for how many minutes. The valve ids are defined within the moisture puck's firmware.
 
