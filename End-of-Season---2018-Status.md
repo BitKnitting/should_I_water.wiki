@@ -32,6 +32,21 @@ valves 101 and 102 are housed within a multi-valve housing:
 Finally, here is watering puck 4:  
 <p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/back_watering_puck.jpg" alt="text" width=400></p>   
 I wired this together last year.  I didn't change anything.  It would be better to have clean connectors as well as a (waterproof) enclosure in which the components snugly fit, i.e.: I should spend time making the device more robust.  For now, I can "string it up just right" to get it to work. 
+# Moisture Puck
+I envisioned a Moisture Puck placed within each watering zone.  I ended up implementing just one moisture puck for all watering zones.:
+<p align="center"><img src="https://github.com/BitKnitting/should_I_water/blob/master/Misc/images/back_moisture_puck.jpg" alt="text" width=400></p>     
   
+When it became super hot every day, instead of checking to see if the soil was moist enough to water, I just watered.  Because the silly SPI on Rasp Pi makes sharing the RFM69 code impossible, I could only run one task at a time.  I ended up running the [happyday_water.service](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-water.service) at the times noted in [happyday_water.timer](https://github.com/BitKnitting/should_I_water/blob/master/Rasp_Pi_2018/should_i_water/happyday-water.timer). 
+  
+Basically, while the Moisture Puck is usable, I ended up not using it.  Rather, just watering by putting times in the timer.  In the future, I will evolve the irrigation system to include moisture checking.  Moisture checking becomes much more interesting when the weather includes rain!
 
+# That's It
+The biggest changes:
+* Rasp Pi became central hub.
+* Controlled by SQLite database.
+* Added planters and irrigation to the front yard.
+* Added sending email about the weather.  I was doing this before I got automation working well.  This way, we could water when watering was needed.  Ultimately, sending email was not that useful.
+* Added solar to the moisture puck.
+
+Until next year.
 
