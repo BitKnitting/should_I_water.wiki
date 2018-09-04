@@ -1,0 +1,1 @@
+This year's evolution of my irrigation system has come to an end.  The goal of this post is to give a status report that is detailed enough to be used to improve on the project next summer.
